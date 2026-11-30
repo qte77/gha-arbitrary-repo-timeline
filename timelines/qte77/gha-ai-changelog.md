@@ -5,11 +5,21 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #42] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [open]
 - [ISSUE #39] docs: adopt README doc-structure canon (2026-06-21) [open]
+- [PR #58] chore(deps): bump github/codeql-action/init from 4.39.3 to 4.39.5 (2026-11-29) [open]
+- [PR #57] chore(deps): bump github/codeql-action/autobuild from 4.39.3 to 4.39.5 (2026-11-29) [open]
+- [PR #56] chore(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.5 (2026-11-29) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [ISSUE #42] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [closed]
+- [PR #55] fix(release): move the floating tag only for the highest release tag (2026-11-29) [closed]
+- [PR #54] ci(release): adopt the qte77/.github reusable release workflows (#42) (2026-11-26) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

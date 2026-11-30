@@ -10,6 +10,12 @@
 
 ## History
 
+<details><summary>2026-11-30</summary>
+
+- [PR #30] chore: relicense from BSD-3-Clause to Apache-2.0 (2026-11-24) [closed]
+
+</details>
+
 <details><summary>2026-11-23</summary>
 
 - [PR #29] chore(claude): set Claude Code output and autocompact env (2026-11-22) [closed]

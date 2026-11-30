@@ -6,8 +6,7 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #490] chore(sources): triage default-seed boards that 404 on ingest (2026-11-11) [open]
-- [ISSUE #489] relevance: screen leaves deal_breaker empty for location, language and export limits (2026-11-11) [open]
+- [ISSUE #541] Link-check the must_haves text in coverage-report.md and honesty-check.md (2026-11-27) [open]
 - [ISSUE #468] decision pre-filter: follow-ups (shared decide(), per-lane questions, re-validation) (2026-10-28) [open]
 - [ISSUE #453] feat(ingest): new ATS adapters — Workday, Haufe/Abacus umantis (2026-10-11) [open]
 - [ISSUE #452] feat: interview-prep workflow (new L3 stage) (2026-10-11) [open]
@@ -24,6 +23,44 @@
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [ISSUE #530] Link-check the CV, cover letter, match and gap report like the prefill pack (2026-11-25) [closed]
+- [ISSUE #526] Enforce the Apply via link rule in code, not only in the prompt (2026-11-25) [closed]
+- [ISSUE #515] persist --merge: a JD the re-screen drops keeps its old score (2026-11-24) [closed]
+- [ISSUE #514] ingest: write jobs-raw.json and corpus.json atomically (2026-11-24) [closed]
+- [ISSUE #513] persist: match screened rows to their batch records instead of trusting the agent's id and url (2026-11-24) [closed]
+- [ISSUE #490] chore(sources): triage default-seed boards that 404 on ingest (2026-11-11) [closed]
+- [ISSUE #489] relevance: screen leaves deal_breaker empty for location, language and export limits (2026-11-11) [closed]
+- [PR #542] chore(settings): compact at a 200K window instead of a 50% override (2026-11-29) [closed]
+- [PR #540] fix(persist-offer): link-check the match, CV, cover letter and gap report (#530) (2026-11-27) [closed]
+- [PR #539] docs(changelog): note the qte77/.github v0.1.2 re-pin (#538) (2026-11-26) [closed]
+- [PR #538] chore(ci): pin qte77/.github reusable workflows to v0.1.2 (2026-11-26) [closed]
+- [PR #537] chore(deps): bump the python-deps group with 3 updates (2026-11-26) [closed]
+- [PR #536] chore(ci): bump qte77/.github/.github/workflows/publish-release.yml from 5ab0cecea3fee43a9c8f5858f7970a088313115e to 3c640766af5a07e671ad1e904f620c0ef6811597 (2026-11-26) [closed]
+- [PR #535] chore(ci): bump qte77/.github/.github/workflows/bump-version.yml from 5ab0cecea3fee43a9c8f5858f7970a088313115e to 3c640766af5a07e671ad1e904f620c0ef6811597 (2026-11-26) [closed]
+- [PR #534] chore(ci): bump qte77/.github/.github/workflows/lint-md-links.yml from 5ab0cecea3fee43a9c8f5858f7970a088313115e to 3c640766af5a07e671ad1e904f620c0ef6811597 (2026-11-26) [closed]
+- [PR #533] chore(ci): bump qte77/.github/.github/workflows/tag-release.yml from 5ab0cecea3fee43a9c8f5858f7970a088313115e to 3c640766af5a07e671ad1e904f620c0ef6811597 (2026-11-26) [closed]
+- [PR #532] chore(ci): bump the github-actions group across 1 directory with 4 updates (2026-11-26) [closed]
+- [PR #531] fix(ingest): replace jobs-raw, corpus and jobs-scored atomically (2026-11-25) [closed]
+- [PR #529] fix(persist): match rows to batch records, remove re-screen drops on merge (2026-11-25) [closed]
+- [PR #528] chore(sources): re-point moved boards, defer the dead ones (2026-11-25) [closed]
+- [PR #527] fix(persist-offer): enforce the Apply via link rule in code (#526) (2026-11-25) [closed]
+- [PR #525] fix(persist): match rows to batch records, remove re-screen drops on merge (2026-11-25) [closed]
+- [PR #524] fix(agents): harden the JD reader: result-as-data rule, credential read denies, apply route without query (2026-11-25) [closed]
+- [PR #523] chore(sources): re-point moved boards, defer the dead ones (2026-11-25) [closed]
+- [PR #522] fix(workflows): run tailor and relevance agents read-only, treat job ads as data (2026-11-25) [closed]
+- [PR #521] docs: record jobup.ch as BLOCKED; refresh plan 014 pack count (2026-11-25) [closed]
+- [PR #520] feat(chunk): carry JD constraints that scoping and the cap cut (for #489) (2026-11-25) [closed]
+- [PR #519] fix(ingest): replace jobs-raw, corpus and jobs-scored atomically (2026-11-25) [closed]
+- [PR #518] feat(tailor): contact placeholders, apply-via line, ignore chat, retry stub CVs (2026-11-25) [closed]
+- [PR #517] feat(chunk): carry JD constraints that scoping and the cap cut (for #489) (2026-11-24) [closed]
+- [PR #516] fix(workflows): run tailor and relevance agents read-only, treat job ads as data (2026-11-24) [closed]
+- [PR #512] docs: record jobup.ch as BLOCKED; refresh plan 014 pack count (2026-11-24) [closed]
+- [PR #511] feat(tailor): contact placeholders, apply-via line, ignore chat, retry stub CVs (2026-11-23) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

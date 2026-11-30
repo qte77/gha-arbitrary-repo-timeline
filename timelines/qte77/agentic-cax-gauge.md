@@ -13,6 +13,37 @@
 
 ## History
 
+<details><summary>2026-11-30</summary>
+
+- [PR #147] chore(settings): compact at a 200K window instead of a 50% override (2026-11-29) [closed]
+- [PR #146] ci(links): exclude one Autodesk news URL that 403s the CI runner (2026-11-26) [closed]
+- [PR #145] feat(bench): IFC extractor and run.sh wiring for the plumbing and wiring briefs (2026-11-26) [closed]
+- [PR #144] docs(plan): rows THEME (brand tokens, dark mode) and ORBIT (interactive orbit) (2026-11-25) [closed]
+- [PR #143] feat(bench): plumbing and wiring briefs with a pure IFC-level classifier (2026-11-25) [closed]
+- [PR #142] docs(contributing): check_links covers anchors; name the offline run (2026-11-25) [closed]
+- [PR #141] docs(landscape): an ECAD file-format post, checked at the vendors' pages (2026-11-25) [closed]
+- [PR #140] docs(landscape): an entry index at the top of the hub (2026-11-25) [closed]
+- [PR #139] docs(landscape): split §3.2, §3.7 and §3.8 into their own files (2026-11-25) [closed]
+- [PR #138] docs(plan): plan 004 for the landscape split (2026-11-25) [closed]
+- [PR #137] chore(site): regenerate the sample reports with v0.3.0 (2026-11-24) [closed]
+- [PR #136] docs(rules): promote the session-tool-text learning to a rule (2026-11-24) [closed]
+- [PR #135] chore(links): check anchors; exclude the Blender API URL CI gets 403 on (2026-11-24) [closed]
+- [PR #134] docs(plan): row BENCH-MEP for plumbing and wiring in the BIM track (2026-11-24) [closed]
+- [PR #133] docs(landscape): re-read Leo AI at source (2026-11-24) [closed]
+- [PR #132] docs(landscape): matchline and Solvaix; narrow the SKIP claim (2026-11-23) [closed]
+- [PR #131] chore(deps): Bump astral-sh/uv from 0.13.8 to 0.13.9 in /bench/fly (2026-11-23) [closed]
+- [PR #130] chore(ci): Bump the github-actions group with 3 updates (2026-11-23) [closed]
+- [PR #129] docs: scope the "nobody else states" positioning claim (2026-11-23) [closed]
+- [PR #128] docs: cite other repos' files as raw permalinks, not blob links (2026-11-23) [closed]
+- [PR #127] docs: release_smoke exit codes and switches (2026-11-23) [closed]
+- [PR #126] docs(plan): defer the blind labels (#97) until after the M3 sitting (2026-11-23) [closed]
+- [PR #125] docs(landscape): drop the ICE blog entry (2026-11-23) [closed]
+- [PR #124] feat(release): make release_smoke checks site/ on a device matrix (2026-11-23) [closed]
+- [PR #123] fix(docs): follow the moved Fusion Electronics API page (§3.2) (2026-11-23) [closed]
+- [PR #122] docs(landscape): SOMA, an MIT-funded interview study and an ICE blog (§3.2) (2026-11-23) [closed]
+
+</details>
+
 <details><summary>2026-11-23</summary>
 
 - [PR #121] docs(plan): status update 2026-11-22 (2026-11-22) [closed]

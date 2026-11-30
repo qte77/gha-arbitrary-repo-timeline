@@ -5,6 +5,8 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #315] Research Monitor: actionable findings (2026-11-25) (2026-11-25) [open]
+- [ISSUE #312] rules: cross-cutting rule set drifts between .claude/rules, workspace-setup and user-level links (tracking) (2026-11-23) [open]
 - [ISSUE #296] Research Monitor: actionable findings (2026-11-18) (2026-11-18) [open]
 - [ISSUE #282] gha-dev: skill for the SHA-pin + grouped Dependabot brief (2026-11-12) [open]
 - [ISSUE #281] cc-meta: tracking — hook-driven compaction (PreCompact snapshot + post-compaction re-onboarding) (2026-11-12) [open]
@@ -23,11 +25,24 @@
 - [ISSUE #125] refactor: consider merging security-audit into codebase-tools (2026-04-21) [open]
 - [ISSUE #101] Evaluate Graphify for skill dependency graph and cross-plugin analysis (2026-04-09) [open]
 - [ISSUE #75] cc-voice: implement STT via Moonshine (/listen) (2026-04-05) [open]
-- [PR #311] ci: run check-mechanical-pr unit tests on PRs (2026-11-22) [open]
-- [PR #197] [PARKED] feat: add unattended-run kit to workspace-setup deployed set (pre-stages qte77 arc-003) (2026-07-28) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [PR #322] fix(statusline): compact@ follows the auto-compact window (2026-11-29) [closed]
+- [PR #321] fix(workspace): compact at a 200K window, drop the percentage override (2026-11-29) [closed]
+- [PR #320] fix(rules): revert compaction guidance to the 50% override (2026-11-29) [closed]
+- [PR #319] docs(rules): trim unattended-execution rule, new compaction-window guidance (2026-11-29) [closed]
+- [PR #318] ci: bump the github-actions group with 4 updates (2026-11-29) [closed]
+- [PR #317] docs(changelog): note the qte77/.github v0.1.2 re-pin (#316) (2026-11-26) [closed]
+- [PR #316] chore(ci): pin qte77/.github reusable workflows to v0.1.2 (2026-11-26) [closed]
+- [PR #314] chore(design-to-pages): rename the pages-ops plugin before its first release (2026-11-24) [closed]
+- [PR #313] feat(pages-ops): add the pages-ops plugin with the syncing-design-snapshot skill (draft) (2026-11-24) [closed]
+- [PR #311] ci: run check-mechanical-pr unit tests on PRs (2026-11-22) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

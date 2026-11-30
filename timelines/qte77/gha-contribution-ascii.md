@@ -5,10 +5,25 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #98] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [open]
+_No open issues or PRs._
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [ISSUE #98] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [closed]
+- [PR #117] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-29) [closed]
+- [PR #116] ci: serialize paint-2025 with gh-pages-paint; github.token for the dry-run paint job (2026-11-29) [closed]
+- [PR #115] ci: grant contents: write only to the jobs that push (2026-11-29) [closed]
+- [PR #114] ci(release): adopt the qte77/.github reusable release workflows (#98) (2026-11-29) [closed]
+- [PR #113] fix(ci): bump codeql-action steps together and group them in Dependabot (2026-11-25) [closed]
+- [PR #112] chore(deps): bump github/codeql-action/autobuild from 4.39.3 to 4.39.4 (2026-11-25) [closed]
+- [PR #111] chore(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.4 (2026-11-25) [closed]
+- [PR #110] chore(deps): bump github/codeql-action/init from 4.39.3 to 4.39.4 (2026-11-25) [closed]
+- [PR #109] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5ab0cecea3fee43a9c8f5858f7970a088313115e to 3c640766af5a07e671ad1e904f620c0ef6811597 (2026-11-25) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

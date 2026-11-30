@@ -20,6 +20,12 @@
 
 ## History
 
+<details><summary>2026-11-30</summary>
+
+- [PR #112] fix(cc-parallel): read the run cost from total_cost_usd (2026-11-25) [closed]
+
+</details>
+
 <details><summary>2026-11-23</summary>
 
 - [ISSUE #61] fix(contrib): actionable error when fork PAT scope insufficient (2026-04-27) [closed]

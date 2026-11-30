@@ -6,10 +6,21 @@
 ## Open
 
 - [ISSUE #15] docs: adopt README doc-structure canon (2026-06-21) [open]
-- [ISSUE #6] FR: derive entry title/description from each doc's YAML frontmatter (2026-04-26) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [ISSUE #6] FR: derive entry title/description from each doc's YAML frontmatter (2026-04-26) [closed]
+- [PR #36] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-29) [closed]
+- [PR #35] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to 9b46337b9cae9b26ec4b35f4112c3e5b3f7ca577 (2026-11-28) [closed]
+- [PR #34] chore(deps): bump the github-codeql-action group with 2 updates (2026-11-28) [closed]
+- [PR #33] docs(changelog): note the qte77/.github v0.1.2 re-pin (#32) (2026-11-26) [closed]
+- [PR #32] chore(ci): pin qte77/.github reusable workflows to v0.1.2 (2026-11-26) [closed]
+- [PR #31] feat(action): derive link title and purpose from doc frontmatter (2026-11-26) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

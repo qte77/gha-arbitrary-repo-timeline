@@ -8,9 +8,21 @@
 
 - [ISSUE #563] Collect daily SPY options open-interest levels (plan 011) (2026-11-22) [open]
 - [ISSUE #418] feat(backtest): private-repo cache so point-in-time statement history stops aging out (2026-09-25) [open]
+- [PR #575] chore(universe): refresh aggregated-scores-worst preset (2026-11-29) [open]
+- [PR #574] chore(universe): refresh aggregated-scores-best preset (2026-11-29) [open]
+- [PR #573] docs: update SBOM (2026-11-29) [open]
+- [PR #572] chore(ci): Bump the github-actions group with 3 updates (2026-11-26) [open]
+- [PR #571] chore(deps): Bump the python-deps group with 2 updates (2026-11-26) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [PR #576] chore(settings): compact at a 200K window instead of a 50% override (2026-11-29) [closed]
+- [PR #570] docs(options-oi): OI timing checked, 13:07 UTC cron stays (plan 011 row 3) (2026-11-23) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

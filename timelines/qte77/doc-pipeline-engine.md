@@ -12,10 +12,22 @@
 - [ISSUE #142] feat: add a pipeline UI (estate vanilla-TS + Vite + qte77/brand) (2026-06-22) [open]
 - [ISSUE #140] chore: evaluate committing a redistribution-clean sample subset (supersede ADR-0010?) (2026-06-22) [open]
 - [ISSUE #63] Run-4 prototype results — 8-variant external + 2-pipeline comparison (2026-04-27) [open]
-- [PR #289] docs: update SBOM (2026-11-22) [open]
+- [PR #296] docs: update SBOM (2026-11-29) [open]
+- [PR #295] docs: update SBOM (2026-11-26) [open]
+- [PR #293] docs: update SBOM (2026-11-26) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [PR #294] docs(changelog): note the qte77/.github v0.1.2 re-pin (#292) (2026-11-26) [closed]
+- [PR #292] chore(ci): pin qte77/.github reusable workflows to v0.1.2 (2026-11-26) [closed]
+- [PR #291] docs: update SBOM (2026-11-25) [closed]
+- [PR #290] chore(deps): Bump the actions-version-updates group with 4 updates (2026-11-23) [closed]
+- [PR #289] docs: update SBOM (2026-11-22) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 
