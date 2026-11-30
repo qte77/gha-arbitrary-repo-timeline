@@ -13,6 +13,15 @@
 
 ## History
 
+<details><summary>2026-11-30</summary>
+
+- [PR #336] docs(changelog): note the qte77/.github v0.1.2 re-pin (#335) (2026-11-26) [closed]
+- [PR #335] chore(ci): pin qte77/.github reusable workflows to v0.1.2 (2026-11-26) [closed]
+- [PR #334] chore(deps): Bump the github-actions group with 2 updates (2026-11-24) [closed]
+- [PR #333] chore: update timelines (2026-11-23) [closed]
+
+</details>
+
 <details><summary>2026-11-23</summary>
 
 - [PR #332] fix(ci): restrict the publish-release workflow_run trigger to main (2026-11-22) [closed]

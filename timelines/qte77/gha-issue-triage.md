@@ -13,6 +13,12 @@
 
 ## History
 
+<details><summary>2026-11-30</summary>
+
+- [PR #149] chore(deps): Bump the github-actions group with 5 updates (2026-11-23) [closed]
+
+</details>
+
 <details><summary>2026-11-23</summary>
 
 - [ISSUE #145] track: AGENTS.md fallback rollout + local cleanup (ai-agents-research plan 0015 row 13-A2) (2026-11-22) [closed]

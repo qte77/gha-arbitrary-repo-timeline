@@ -5,11 +5,20 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #79] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [open]
 - [ISSUE #57] chore: publish to GitHub Marketplace (2026-04-05) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [ISSUE #79] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [closed]
+- [PR #98] docs: pin usage examples to @v0, the floating tag at the latest release (2026-11-29) [closed]
+- [PR #97] fix(release): move the floating tag only for the highest release tag (2026-11-29) [closed]
+- [PR #96] ci(release): adopt the qte77/.github reusable release workflows (#79) (2026-11-26) [closed]
+- [PR #95] chore(deps): bump the codeql-action group with 2 updates (2026-11-23) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

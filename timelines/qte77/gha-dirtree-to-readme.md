@@ -5,10 +5,22 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #95] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [open]
+- [PR #127] chore(deps): bump github/codeql-action/init from 4.39.3 to 4.39.5 (2026-11-29) [open]
+- [PR #126] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to a53ff85d93c4639002dc66b5aa065ec5ba2d866a (2026-11-29) [open]
+- [PR #125] chore(deps): bump github/codeql-action/autobuild from 4.39.3 to 4.39.5 (2026-11-29) [open]
+- [PR #124] chore(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.5 (2026-11-29) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [ISSUE #95] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [closed]
+- [PR #128] fix(release): move the floating tag only for the highest release tag (2026-11-29) [closed]
+- [PR #123] ci(release): adopt the qte77/.github reusable release workflows (#95) (2026-11-28) [closed]
+- [PR #122] docs(workflow): replace stale TODO with a note on the nav-file copy (2026-11-25) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

@@ -5,14 +5,32 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #171] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [open]
 - [ISSUE #107] feat(arxiv): align output CSV schema with downstream eval action (2026-05-20) [open]
-- [ISSUE #99] Add SocArxiv (OSF-backed) fetcher behind SERVER dispatch (2026-05-20) [open]
 - [ISSUE #98] Add weekly SVG visualization (bash+awk, GH light/dark) (2026-05-20) [open]
 - [ISSUE #69] Add chemRxiv support (separate fetcher behind SERVER dispatch) (2026-05-06) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [ISSUE #171] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [closed]
+- [ISSUE #99] Add SocArxiv (OSF-backed) fetcher behind SERVER dispatch (2026-05-20) [closed]
+- [PR #272] chore: update ./data/biorxiv (2026-11-30) [closed]
+- [PR #271] chore: update ./data/arxiv (2026-11-30) [closed]
+- [PR #270] chore: update ./data/medrxiv (2026-11-30) [closed]
+- [PR #269] chore: update ./data/biorxiv (2026-11-30) [closed]
+- [PR #268] chore: update ./data/arxiv (2026-11-30) [closed]
+- [PR #267] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-29) [closed]
+- [PR #266] docs: cover psyArXiv/SocArxiv in data, usage and action texts; changelog for #265 (2026-11-26) [closed]
+- [PR #265] ci: pin bump-version to v0.1.2 and fix stale comments and docs (2026-11-26) [closed]
+- [PR #264] Chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 4613389d22779a8d8ba623a418f7c94415e49da9 to 3c640766af5a07e671ad1e904f620c0ef6811597 (2026-11-26) [closed]
+- [PR #263] Chore(deps): bump qte77/.github/.github/workflows/bump-version.yml from 4613389d22779a8d8ba623a418f7c94415e49da9 to 3c640766af5a07e671ad1e904f620c0ef6811597 (2026-11-26) [closed]
+- [PR #262] Chore(deps): bump the actions-version-updates group across 1 directory with 3 updates (2026-11-26) [closed]
+- [PR #261] Chore(deps): bump the codeql-action group across 1 directory with 3 updates (2026-11-26) [closed]
+- [PR #260] feat(osf): add SocArxiv server on the OSF-generic path (2026-11-25) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

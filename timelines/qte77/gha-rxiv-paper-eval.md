@@ -6,7 +6,6 @@
 ## Open
 
 - [ISSUE #111] Extraction: 31 % of replies fail to parse on llama-3.3-70b (W45); consider JSON mode or a retry (2026-11-17) [open]
-- [ISSUE #79] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [open]
 - [ISSUE #76] Sparse biorxiv feed weeks → self-test is low-signal (W24 had 1 row, 0 relevant) (2026-06-27) [open]
 - [ISSUE #70] docs: adopt README doc-structure canon (2026-06-21) [open]
 - [ISSUE #63] fix(eval): keyword pre-filter drops short acronyms (AMP, LLM, RNA) (2026-05-25) [open]
@@ -14,9 +13,23 @@
 - [ISSUE #58] refactor(classifiers): single OpenAIModelSpecClassifier + SDK-backed Anthropic (2026-05-25) [open]
 - [ISSUE #55] feat: publish as GitHub Actions Marketplace composite action (2026-05-23) [open]
 - [ISSUE #14] Self-test: weekly smoke results (2026-05-11) [open]
+- [PR #131] chore(deps): bump httpx2 from 2.10.0 to 2.12.0 in the uv-security-updates group across 1 directory (2026-11-29) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-11-30</summary>
+
+- [ISSUE #79] chore(ci): adopt qte77/.github reusable release workflows (2026-06-28) [closed]
+- [PR #132] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-29) [closed]
+- [PR #130] ci(release): call the qte77/.github bump-version reusable (#79) (2026-11-26) [closed]
+- [PR #129] chore(deps): bump the uv-security-updates group across 1 directory with 3 updates (2026-11-26) [closed]
+- [PR #128] chore(deps): bump the uv-version-updates group across 1 directory with 2 updates (2026-11-26) [closed]
+- [PR #127] chore(deps): bump the actions-version-updates group with 5 updates (2026-11-26) [closed]
+- [PR #126] chore: license under Apache-2.0 (2026-11-24) [closed]
+- [PR #125] fix(eval): skip the in-progress ISO week stub in week auto-discovery (2026-11-24) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

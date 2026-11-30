@@ -17,6 +17,15 @@
 
 ## History
 
+<details><summary>2026-11-30</summary>
+
+- [PR #116] chore: license under Apache-2.0 (2026-11-24) [closed]
+- [PR #115] chore(deps): bump the actions-minor-patch group with 2 updates (2026-11-23) [closed]
+- [PR #114] chore(deps-dev): bump @cloudflare/workers-types from 5.20261119.1 to 5.20261120.1 in /worker in the worker-npm-minor-patch group (2026-11-23) [closed]
+- [PR #113] chore(scan): update scan results (2026-11-23) [closed]
+
+</details>
+
 <details><summary>2026-11-23</summary>
 
 - [ISSUE #74] oraAi: POST /api/scan serves a cached result, so scans after a deploy never see the change (2026-10-06) [closed]
