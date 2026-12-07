@@ -13,9 +13,18 @@
 - [ISSUE #17] Revisit dns-aid signal once a DNS agent-identity draft reaches consensus (2026-09-17) [open]
 - [ISSUE #6] crosswalk.ts places api-catalog under Discovery; isitagentready.com groups it under "Protocol Discovery" — reconcile against upstream table (2026-09-16) [open]
 - [ISSUE #5] Candidate crosswalk signal gaps surfaced by ora.ai / isitagentready.com comparison: a11y, WebMCP, Link response headers, ARD (2026-09-16) [open]
+- [PR #120] chore(deps-dev): bump the worker-npm-minor-patch group in /worker with 3 updates (2026-11-30) [open]
+- [PR #119] chore(deps-dev): bump the npm-minor-patch group with 2 updates (2026-11-30) [open]
+- [PR #118] chore(deps): bump the actions-minor-patch group with 2 updates (2026-11-30) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [PR #117] chore(scan): update scan results (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

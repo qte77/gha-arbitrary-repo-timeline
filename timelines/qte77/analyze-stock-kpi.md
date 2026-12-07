@@ -8,14 +8,24 @@
 
 - [ISSUE #563] Collect daily SPY options open-interest levels (plan 011) (2026-11-22) [open]
 - [ISSUE #418] feat(backtest): private-repo cache so point-in-time statement history stops aging out (2026-09-25) [open]
+- [PR #581] chore(universe): refresh aggregated-scores-worst preset (2026-12-06) [open]
+- [PR #580] chore(universe): refresh aggregated-scores-best preset (2026-12-06) [open]
+- [PR #579] docs: update SBOM (2026-12-06) [open]
+- [PR #578] chore(ci): Bump the github-actions group across 1 directory with 5 updates (2026-12-03) [open]
+- [PR #577] chore(deps): Bump the python-deps group across 1 directory with 3 updates (2026-12-03) [open]
 - [PR #575] chore(universe): refresh aggregated-scores-worst preset (2026-11-29) [open]
 - [PR #574] chore(universe): refresh aggregated-scores-best preset (2026-11-29) [open]
 - [PR #573] docs: update SBOM (2026-11-29) [open]
-- [PR #572] chore(ci): Bump the github-actions group with 3 updates (2026-11-26) [open]
-- [PR #571] chore(deps): Bump the python-deps group with 2 updates (2026-11-26) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [PR #572] chore(ci): Bump the github-actions group with 3 updates (2026-11-26) [closed]
+- [PR #571] chore(deps): Bump the python-deps group with 2 updates (2026-11-26) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

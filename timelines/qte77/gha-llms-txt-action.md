@@ -6,6 +6,7 @@
 ## Open
 
 - [ISSUE #15] docs: adopt README doc-structure canon (2026-06-21) [open]
+- [PR #37] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-05) [open]
 <!-- open-section-end -->
 
 ## History

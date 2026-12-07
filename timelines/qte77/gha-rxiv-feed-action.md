@@ -8,9 +8,24 @@
 - [ISSUE #107] feat(arxiv): align output CSV schema with downstream eval action (2026-05-20) [open]
 - [ISSUE #98] Add weekly SVG visualization (bash+awk, GH light/dark) (2026-05-20) [open]
 - [ISSUE #69] Add chemRxiv support (separate fetcher behind SERVER dispatch) (2026-05-06) [open]
+- [PR #274] Chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 3c640766af5a07e671ad1e904f620c0ef6811597 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-03) [open]
+- [PR #273] Chore(deps): bump the codeql-action group with 3 updates (2026-12-03) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [PR #282] chore: update ./data/medrxiv (2026-12-07) [closed]
+- [PR #281] chore: update ./data/biorxiv (2026-12-07) [closed]
+- [PR #280] chore: update ./data/arxiv (2026-12-07) [closed]
+- [PR #279] chore: update ./data/medrxiv (2026-12-07) [closed]
+- [PR #278] chore: update ./data/biorxiv (2026-12-07) [closed]
+- [PR #277] chore: update ./data/arxiv (2026-12-07) [closed]
+- [PR #276] docs: name the arXiv dedup key (DOI, Version) after #275 (2026-12-06) [closed]
+- [PR #275] feat(arxiv)!: rename CSV columns to Date, DOI, Category (2026-12-05) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

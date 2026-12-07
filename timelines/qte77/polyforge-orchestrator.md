@@ -5,6 +5,8 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #121] cc-parallel.sh: follow-ups from the #120 review (hooks, cost total, exit code, old bugs) (2026-11-30) [open]
+- [ISSUE #116] Retire per-repo devcontainers: the polyforge host runs `make setup` in each repo (2026-11-30) [open]
 - [ISSUE #106] Multi-session steering: closed session hierarchy, inbound settings per role, merge-gate script (2026-11-13) [open]
 - [ISSUE #104] Actions-policy script: report tag-pinned uses: refs and settings drift, apply on request (2026-11-12) [open]
 - [ISSUE #103] Estate sweep: mark Dependabot alerts already fixed on the default branch (2026-11-12) [open]
@@ -19,6 +21,23 @@
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [ISSUE #124] docs: codespaces.md token precedence puts GITHUB_TOKEN above GH_TOKEN; gh documents the reverse (2026-12-03) [closed]
+- [ISSUE #118] docs: GH_TOKEN alias described in the docs, but devcontainer.json forwards GH_PAT only (2026-11-30) [closed]
+- [PR #126] docs: token precedence matches gh help environment; signing rationale (closes #124) (2026-12-03) [closed]
+- [PR #125] docs: containerEnv forwards GH_PAT only; drop the GH_TOKEN alias from the docs (closes #118) (2026-12-03) [closed]
+- [PR #123] feat(setup): setup_dotfiles clones DOTFILES_REPO and runs its install.sh (2026-11-30) [closed]
+- [PR #122] feat(scripts): read-only Actions policy report, first version (#104) (2026-11-30) [closed]
+- [PR #120] feat(cc-parallel): spend cap, job limit and permission passthrough (#92 items 2-5) (2026-11-30) [closed]
+- [PR #119] feat(estate-status): mark Dependabot alerts already fixed on the default branch (2026-11-30) [closed]
+- [PR #117] feat(setup): run each repo's make setup from setup_repos (#116 step 1) (2026-11-30) [closed]
+- [PR #115] chore(deps): bump the npm-deps group with 2 updates (2026-11-30) [closed]
+- [PR #114] chore(ci): bump the github-actions group with 2 updates (2026-11-30) [closed]
+- [PR #113] ci: add Dependabot version updates for npm and GitHub Actions (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

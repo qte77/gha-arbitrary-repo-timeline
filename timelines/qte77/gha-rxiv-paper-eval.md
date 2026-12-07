@@ -13,10 +13,23 @@
 - [ISSUE #58] refactor(classifiers): single OpenAIModelSpecClassifier + SDK-backed Anthropic (2026-05-25) [open]
 - [ISSUE #55] feat: publish as GitHub Actions Marketplace composite action (2026-05-23) [open]
 - [ISSUE #14] Self-test: weekly smoke results (2026-05-11) [open]
+- [PR #135] chore(deps-dev): bump bump-my-version from 1.8.1 to 1.8.7 in the uv-version-updates group across 1 directory (2026-12-03) [open]
+- [PR #134] chore(deps): bump the actions-version-updates group with 2 updates (2026-12-03) [open]
 - [PR #131] chore(deps): bump httpx2 from 2.10.0 to 2.12.0 in the uv-security-updates group across 1 directory (2026-11-29) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [ISSUE #136] arxiv CSV: accept the renamed producer headers (Date, DOI, Category) alongside the legacy ones (2026-12-04) [closed]
+- [PR #140] feat(release): v0.8.0 (2026-12-06) [closed]
+- [PR #139] feat(extract): opt-in JSON mode for the extraction call (2026-12-05) [closed]
+- [PR #138] feat(extract): opt-in JSON mode for the extraction call (2026-12-04) [closed]
+- [PR #137] feat(arxiv): accept renamed producer CSV headers (Date, DOI, Category) (2026-12-04) [closed]
+- [PR #133] ci: move the decide.py checkout of qte77/.github to v0.1.3 (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

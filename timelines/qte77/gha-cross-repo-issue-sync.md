@@ -6,9 +6,17 @@
 ## Open
 
 - [ISSUE #57] chore: publish to GitHub Marketplace (2026-04-05) [open]
+- [PR #100] chore(deps): bump the codeql-action group with 2 updates (2026-11-30) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [PR #101] docs: disable MD041 for the PR template (2026-11-30) [closed]
+- [PR #99] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

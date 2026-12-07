@@ -6,7 +6,8 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #541] Link-check the must_haves text in coverage-report.md and honesty-check.md (2026-11-27) [open]
+- [ISSUE #545] feat(trends): aggregate salary bands per role family - DEFERRED (2026-11-30) [open]
+- [ISSUE #544] feat(trends): certification demand counts for career pages - DEFERRED (2026-11-30) [open]
 - [ISSUE #468] decision pre-filter: follow-ups (shared decide(), per-lane questions, re-validation) (2026-10-28) [open]
 - [ISSUE #453] feat(ingest): new ATS adapters — Workday, Haufe/Abacus umantis (2026-10-11) [open]
 - [ISSUE #452] feat: interview-prep workflow (new L3 stage) (2026-10-11) [open]
@@ -23,6 +24,25 @@
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [ISSUE #541] Link-check the must_haves text in coverage-report.md and honesty-check.md (2026-11-27) [closed]
+- [PR #557] docs: resultsDir in the workflow examples; plan 014 watch-out (2026-12-07) [closed]
+- [PR #556] feat: honor AJOA_RESULTS_DIR in the Makefile, scripts, preview and workflows (2026-12-06) [closed]
+- [PR #555] docs: plan 014 shortened-id fix; learnings note on a restated mid-run message (2026-12-06) [closed]
+- [PR #554] chore(ci): pin lint-md-links to qte77/.github v0.1.3 (2026-12-05) [closed]
+- [PR #553] docs: learnings for the #552 CV check and pack wording leaks; plan 014 pack status (2026-12-04) [closed]
+- [PR #552] fix(tailor): clean the CV draft and retry when it does not open with the name line (2026-12-04) [closed]
+- [PR #551] fix(persist-offer): link-check the must_haves cells (#541) (2026-12-04) [closed]
+- [PR #550] chore(deps): bump the python-deps group with 2 updates (2026-12-03) [closed]
+- [PR #549] chore(ci): bump qte77/.github/.github/workflows/lint-md-links.yml from 3c640766af5a07e671ad1e904f620c0ef6811597 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-03) [closed]
+- [PR #548] chore(sources): monthly source freshness (20261201) (2026-12-01) [closed]
+- [PR #547] chore(settings): allow a bare actionlint without a prompt (2026-11-30) [closed]
+- [PR #546] docs(plans): drop token-unsetting gh wrappers from plans 001-010 (2026-11-30) [closed]
+- [PR #543] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

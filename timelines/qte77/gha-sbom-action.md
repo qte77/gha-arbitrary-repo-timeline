@@ -6,12 +6,18 @@
 ## Open
 
 - [ISSUE #37] SBOM PRs can't merge under signed-commit and required-CodeQL rules without manual steps (2026-11-02) [open]
-- [PR #55] chore(deps): Bump qte77/.github/.github/workflows/lint-md-links.yml from 4613389d22779a8d8ba623a418f7c94415e49da9 to 9b46337b9cae9b26ec4b35f4112c3e5b3f7ca577 (2026-11-27) [open]
-- [PR #54] chore(deps): Bump the actions-version-updates group with 2 updates (2026-11-27) [open]
-- [PR #53] chore(deps): Bump the codeql-action group with 2 updates (2026-11-27) [open]
+- [PR #54] chore(deps): Bump the actions-version-updates group across 1 directory with 2 updates (2026-11-27) [open]
+- [PR #53] chore(deps): Bump the codeql-action group across 1 directory with 2 updates (2026-11-27) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [PR #56] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-30) [closed]
+- [PR #55] chore(deps): Bump qte77/.github/.github/workflows/lint-md-links.yml from 4613389d22779a8d8ba623a418f7c94415e49da9 to 9b46337b9cae9b26ec4b35f4112c3e5b3f7ca577 (2026-11-27) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 
