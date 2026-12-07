@@ -9,9 +9,18 @@
 - [ISSUE #34] Build Hyperspace Drive for Mars Mission (HIGHEST PRIORITY) (2026-05-11) [open]
 - [ISSUE #33] Go To Mars. Don't Make Mistakes. (2026-05-11) [open]
 - [ISSUE #30] Go To Moon. Don't Make Mistakes. (2026-05-11) [open]
+- [PR #153] chore(deps): Bump the github-actions group across 1 directory with 4 updates (2026-12-03) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [PR #152] chore(action): pin decide gate checkout to v0.1.3 tag commit (2026-12-02) [closed]
+- [PR #151] chore(deps): Bump the github-actions group with 3 updates (2026-11-30) [closed]
+- [PR #150] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

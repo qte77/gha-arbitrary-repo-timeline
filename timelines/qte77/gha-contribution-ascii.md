@@ -5,7 +5,7 @@
 <!-- open-section-start -->
 ## Open
 
-_No open issues or PRs._
+- [PR #118] chore(deps): bump the codeql-action group with 3 updates (2026-12-02) [open]
 <!-- open-section-end -->
 
 ## History

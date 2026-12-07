@@ -5,10 +5,19 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #34] research input: GTM concepts from a screenshot triage (funnel, positioning, GEO, onboarding, moats) (2026-12-04) [open]
+- [ISSUE #33] research input: Monid, pay-per-call tool gateway for agents (pricing and positioning example) (2026-12-03) [open]
 - [ISSUE #20] docs: adopt README doc-structure canon (2026-06-21) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [ISSUE #31] Remove .devcontainer/ and add a `make setup` target for the polyforge host (2026-11-30) [closed]
+- [PR #32] chore(devcontainer): add make setup and remove .devcontainer (2026-12-01) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

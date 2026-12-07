@@ -5,13 +5,23 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #62] Follow-ups to #61: pin act/gh downloads, temp-dir cleanup, install dir, Dockerfile, venv (2026-12-01) [open]
 - [ISSUE #39] docs: adopt README doc-structure canon (2026-06-21) [open]
+- [PR #63] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-06) [open]
 - [PR #58] chore(deps): bump github/codeql-action/init from 4.39.3 to 4.39.5 (2026-11-29) [open]
 - [PR #57] chore(deps): bump github/codeql-action/autobuild from 4.39.3 to 4.39.5 (2026-11-29) [open]
 - [PR #56] chore(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.5 (2026-11-29) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [ISSUE #60] Remove .devcontainer/ and add a `make setup` target for the polyforge host (2026-11-30) [closed]
+- [PR #61] chore(make): setup fails on failed steps; remove .devcontainer (2026-12-01) [closed]
+- [PR #59] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

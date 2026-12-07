@@ -5,11 +5,10 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #316] utils.robots.is_allowed depends on the stdlib robotparser version: on Python 3.12 (3.11?) it ignores RFC 9309 wildcards, $ and longest-match (2026-11-28) [open]
-- [ISSUE #315] doctor --fix fails with ENOENT when the browser cache path is a dangling symlink (devcontainer cache wiped) (2026-11-28) [open]
+- [ISSUE #320] Concepts from triage: site-to-API adapters, persistent CDP REPL, per-site adapters as CLI and skill (inbox_2, 2026-12-04) (2026-12-04) [open]
+- [ISSUE #318] Setup without a devcontainer: how the polyforge host sets up polyfetch-scrape, plus a `make setup` target (2026-11-30) [open]
 - [ISSUE #314] A 200 page behind an in-page sign-in modal can still carry the full content in JSON-LD; surface it instead of only the @types (2026-11-28) [open]
 - [ISSUE #313] fetch --output on the patchright tier: save the rendered page to a file (headed runs under xvfb-run mix errors into --show-body) (2026-11-28) [open]
-- [ISSUE #312] fetch --json: a missing browser executable crashes with a raw traceback instead of the JSON error schema (2026-11-28) [open]
 - [ISSUE #311] render: read-only interaction mode for surveying untrusted pages (abort non-GET and off-page navigation) + hover/scroll/mouse capture helpers (2026-11-27) [open]
 - [ISSUE #292] Persistent browser profile (user_data_dir) for session continuity across runs (2026-11-12) [open]
 - [ISSUE #282] Analyse a page's embedded video: find the media URL, download it, extract frames (2026-11-12) [open]
@@ -20,10 +19,25 @@
 - [ISSUE #179] feat: diagnostic report of browser automation-fingerprint signals (why a target flags the session) (2026-07-19) [open]
 - [ISSUE #144] Add a reusable headless ui-check helper (dedupe across consumers) (2026-07-11) [open]
 - [ISSUE #59] feat(backend): headed-browser manual-takeover handoff for captcha / hardened blocks (2026-06-22) [open]
-- [PR #310] chore(ci): bump the github-actions group with 4 updates (2026-11-26) [open]
+- [PR #319] chore(deps): bump the python-deps group across 1 directory with 2 updates (2026-12-03) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [ISSUE #316] utils.robots.is_allowed depends on the stdlib robotparser version: on Python 3.12 (3.11?) it ignores RFC 9309 wildcards, $ and longest-match (2026-11-28) [closed]
+- [ISSUE #315] doctor --fix fails with ENOENT when the browser cache path is a dangling symlink (devcontainer cache wiped) (2026-11-28) [closed]
+- [ISSUE #312] fetch --json: a missing browser executable crashes with a raw traceback instead of the JSON error schema (2026-11-28) [closed]
+- [PR #326] fix(cli): doctor --fix handles a dangling browser-cache symlink (#315) (2026-12-06) [closed]
+- [PR #325] fix(patchright): a missing browser gives the JSON error schema, not a traceback (#312) (2026-12-06) [closed]
+- [PR #324] fix(robots): own RFC 9309 matcher instead of the version-dependent stdlib robotparser (#316) (2026-12-06) [closed]
+- [PR #323] chore(deps): bump filelock 4.2.4 -> 4.3.3 to clear pip-audit advisories (2026-12-06) [closed]
+- [PR #322] chore(deps): bump filelock from 4.2.4 to 4.3.0 (2026-12-06) [closed]
+- [PR #321] ci: test on Python 3.11 and 3.14 instead of the runner's python3 (2026-12-06) [closed]
+- [PR #310] chore(ci): bump the github-actions group across 1 directory with 4 updates (2026-11-26) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

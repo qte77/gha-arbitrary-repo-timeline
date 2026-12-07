@@ -5,6 +5,9 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #327] docs-governance and workspace templates: AGENTS.md-only canon (qte77#190) (2026-12-04) [open]
+- [ISSUE #325] Research Monitor: actionable findings (2026-12-02) (2026-12-02) [open]
+- [ISSUE #324] Remove .devcontainer/ and add a `make setup` target for the polyforge host (2026-11-30) [open]
 - [ISSUE #315] Research Monitor: actionable findings (2026-11-25) (2026-11-25) [open]
 - [ISSUE #312] rules: cross-cutting rule set drifts between .claude/rules, workspace-setup and user-level links (tracking) (2026-11-23) [open]
 - [ISSUE #296] Research Monitor: actionable findings (2026-11-18) (2026-11-18) [open]
@@ -25,9 +28,17 @@
 - [ISSUE #125] refactor: consider merging security-audit into codebase-tools (2026-04-21) [open]
 - [ISSUE #101] Evaluate Graphify for skill dependency graph and cross-plugin analysis (2026-04-09) [open]
 - [ISSUE #75] cc-voice: implement STT via Moonshine (/listen) (2026-04-05) [open]
+- [PR #329] ci: bump the github-actions group with 2 updates (2026-12-06) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [PR #326] docs(rules): add provenance-first rule for products that show sourced facts (2026-12-03) [closed]
+- [PR #323] ci: re-pin qte77/.github reusable workflows to v0.1.3 (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

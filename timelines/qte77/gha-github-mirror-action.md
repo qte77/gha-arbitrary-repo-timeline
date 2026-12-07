@@ -11,6 +11,7 @@
 - [ISSUE #9] Add GITLAB_PAT + CODEBERG_PAT as repo secrets (2026-03-24) [open]
 - [ISSUE #8] Create Codeberg account + setup (2026-03-24) [open]
 - [ISSUE #7] Create GitLab account + setup (2026-03-24) [open]
+- [PR #67] chore(deps): bump DavidAnson/markdownlint-cli2-action from 23.0.0 to 25.1.0 (2026-12-01) [open]
 - [PR #66] chore(deps): bump the github-codeql-action group with 2 updates (2026-11-24) [open]
 <!-- open-section-end -->
 

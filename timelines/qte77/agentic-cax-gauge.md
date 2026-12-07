@@ -5,13 +5,26 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #153] research input: 13 engineering-AI leads from a screenshot triage, for landscape and benchmarking docs (2026-12-04) [open]
+- [ISSUE #152] Doc graph (as in ai-agents-research): when and how to adopt it (2026-12-04) [open]
+- [ISSUE #151] research input: Gradon, a commercial AEC agent, for landscape-bim § 3.7 (2026-12-03) [open]
+- [ISSUE #150] ci: watch tools: upstream release/licence watch and arXiv paper eval (2026-12-03) [open]
 - [ISSUE #97] BENCH — label the 30 pilot runs blind (owner) (2026-11-13) [open]
 - [ISSUE #94] BENCH-3 — benchmark design upgrades (band recompute test, control STLs, intent-only briefs, second rater, provenance, held-out set) (2026-11-13) [open]
 - [ISSUE #25] MB — BIM preflight (IFC), data-gated (2026-10-06) [open]
 - [ISSUE #17] M3 — Adoption (wire so101/i3mega to the gauge) (2026-09-19) [open]
+- [PR #149] chore(deps): Bump astral-sh/uv from 0.13.9 to 0.13.10 in /bench/fly (2026-11-30) [open]
+- [PR #148] chore(ci): Bump the github-actions group with 2 updates (2026-11-30) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-07</summary>
+
+- [PR #155] docs(landscape): remove the drawing-agent.com link (2026-12-06) [closed]
+- [PR #154] docs(plan): plan 005, an entry-level doc graph after THEME (#152) (2026-12-06) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 
