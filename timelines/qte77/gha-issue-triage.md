@@ -9,10 +9,17 @@
 - [ISSUE #34] Build Hyperspace Drive for Mars Mission (HIGHEST PRIORITY) (2026-05-11) [open]
 - [ISSUE #33] Go To Mars. Don't Make Mistakes. (2026-05-11) [open]
 - [ISSUE #30] Go To Moon. Don't Make Mistakes. (2026-05-11) [open]
-- [PR #153] chore(deps): Bump the github-actions group across 1 directory with 4 updates (2026-12-03) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #155] ci: add dependency review on pull requests (2026-12-12) [closed]
+- [PR #154] chore(deps): Bump the github-actions group across 1 directory with 5 updates (2026-12-07) [closed]
+- [PR #153] chore(deps): Bump the github-actions group across 1 directory with 4 updates (2026-12-03) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

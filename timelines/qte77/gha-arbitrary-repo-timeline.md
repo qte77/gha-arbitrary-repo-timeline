@@ -9,10 +9,17 @@
 - [ISSUE #238] feat: publish cross-repo overview via GitHub Pages (2026-09-18) [open]
 - [ISSUE #109] feat: account-level meta tracker — repos timeline, theme inference, external contributions (2026-05-09) [open]
 - [ISSUE #83] consider replacing hand-rolled awk SVG renderer with mermaid or vega-lite (2026-05-08) [open]
-- [PR #339] chore(deps): Bump the github-actions group with 2 updates (2026-12-01) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #341] chore(deps): Bump the github-actions group across 1 directory with 3 updates (2026-12-08) [closed]
+- [PR #340] chore: update timelines (2026-12-07) [closed]
+- [PR #339] chore(deps): Bump the github-actions group with 2 updates (2026-12-01) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

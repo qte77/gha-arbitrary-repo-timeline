@@ -7,13 +7,21 @@
 
 - [ISSUE #62] Follow-ups to #61: pin act/gh downloads, temp-dir cleanup, install dir, Dockerfile, venv (2026-12-01) [open]
 - [ISSUE #39] docs: adopt README doc-structure canon (2026-06-21) [open]
-- [PR #63] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-06) [open]
-- [PR #58] chore(deps): bump github/codeql-action/init from 4.39.3 to 4.39.5 (2026-11-29) [open]
-- [PR #57] chore(deps): bump github/codeql-action/autobuild from 4.39.3 to 4.39.5 (2026-11-29) [open]
-- [PR #56] chore(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.5 (2026-11-29) [open]
+- [PR #66] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 211883188e9cac2d13239d3ae240ce7c6d87bd5e to 7b5ca50c6cdc0a7d02a908685811abffbc89b163 (2026-12-13) [open]
+- [PR #65] chore(deps): bump the codeql-action group with 3 updates (2026-12-13) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #64] ci(codeql): move init, autobuild and analyze to v4.39.5 together (2026-12-11) [closed]
+- [PR #63] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-06) [closed]
+- [PR #58] chore(deps): bump github/codeql-action/init from 4.39.3 to 4.39.5 (2026-11-29) [closed]
+- [PR #57] chore(deps): bump github/codeql-action/autobuild from 4.39.3 to 4.39.5 (2026-11-29) [closed]
+- [PR #56] chore(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.5 (2026-11-29) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

@@ -5,6 +5,10 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #339] rules: three learnings handed over from a consumer repo (evidence for read-discipline and fetch guidance) (2026-12-11) [open]
+- [ISSUE #337] rtk hook: multi-file cat is rewritten to a command that fails (evidence for hygiene plan row 30) (2026-12-11) [open]
+- [ISSUE #333] Research Monitor: actionable findings (2026-12-09) (2026-12-09) [open]
+- [ISSUE #330] Canon drift: docs-governance templates differ from the qte77 canon (2026-12-07) [open]
 - [ISSUE #327] docs-governance and workspace templates: AGENTS.md-only canon (qte77#190) (2026-12-04) [open]
 - [ISSUE #325] Research Monitor: actionable findings (2026-12-02) (2026-12-02) [open]
 - [ISSUE #324] Remove .devcontainer/ and add a `make setup` target for the polyforge host (2026-11-30) [open]
@@ -28,10 +32,23 @@
 - [ISSUE #125] refactor: consider merging security-audit into codebase-tools (2026-04-21) [open]
 - [ISSUE #101] Evaluate Graphify for skill dependency graph and cross-plugin analysis (2026-04-09) [open]
 - [ISSUE #75] cc-voice: implement STT via Moonshine (/listen) (2026-04-05) [open]
-- [PR #329] ci: bump the github-actions group with 2 updates (2026-12-06) [open]
+- [PR #340] ci: bump the github-actions group with 4 updates (2026-12-13) [open]
+- [PR #332] feat(workspace): ask only for risky git push forms (2026-12-08) [open]
+- [PR #328] docs: align governance templates with AGENTS-only canon (2026-12-05) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #338] fix(workspace-setup,workspace-sandbox): quote plugin path in hook commands (2026-12-11) [closed]
+- [PR #336] feat(workspace-setup,workspace-sandbox): post-compaction reminder hook (2026-12-10) [closed]
+- [PR #335] feat(cc-meta): owner-only go, done, wrap and salvage commands (2026-12-10) [closed]
+- [PR #334] docs(rules): progress report ends each closing message as a Status block (2026-12-10) [closed]
+- [PR #331] docs(rules): scripts and probes go in files, not on the Bash line (2026-12-07) [closed]
+- [PR #329] ci: bump the github-actions group with 2 updates (2026-12-06) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

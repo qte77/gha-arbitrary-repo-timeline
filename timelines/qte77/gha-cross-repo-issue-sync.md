@@ -6,10 +6,16 @@
 ## Open
 
 - [ISSUE #57] chore: publish to GitHub Marketplace (2026-04-05) [open]
-- [PR #100] chore(deps): bump the codeql-action group with 2 updates (2026-11-30) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #102] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-07) [closed]
+- [PR #100] chore(deps): bump the codeql-action group across 1 directory with 2 updates (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

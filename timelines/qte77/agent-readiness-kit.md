@@ -5,6 +5,7 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #123] ora.ai client follow-ups from the #107 review (2026-12-12) [open]
 - [ISSUE #77] ora.ai relevance on platform subdomains (*.pages.dev) flips API checks from n/a to fail (2026-10-06) [open]
 - [ISSUE #43] Crosswalk principle: present-but-non-functional discovery docs should score worse than absent ones (2026-09-18) [open]
 - [ISSUE #25] [agent-readiness] sortmy-london remediation (2026-09-17) [open]
@@ -13,12 +14,20 @@
 - [ISSUE #17] Revisit dns-aid signal once a DNS agent-identity draft reaches consensus (2026-09-17) [open]
 - [ISSUE #6] crosswalk.ts places api-catalog under Discovery; isitagentready.com groups it under "Protocol Discovery" — reconcile against upstream table (2026-09-16) [open]
 - [ISSUE #5] Candidate crosswalk signal gaps surfaced by ora.ai / isitagentready.com comparison: a11y, WebMCP, Link response headers, ARD (2026-09-16) [open]
-- [PR #120] chore(deps-dev): bump the worker-npm-minor-patch group in /worker with 3 updates (2026-11-30) [open]
-- [PR #119] chore(deps-dev): bump the npm-minor-patch group with 2 updates (2026-11-30) [open]
-- [PR #118] chore(deps): bump the actions-minor-patch group with 2 updates (2026-11-30) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #124] chore(scan): update scan results (2026-12-12) [closed]
+- [PR #122] chore(deps): bump the actions-minor-patch group across 1 directory with 4 updates (2026-12-07) [closed]
+- [PR #121] chore(scan): update scan results (2026-12-07) [closed]
+- [PR #120] chore(deps-dev): bump the worker-npm-minor-patch group across 1 directory with 3 updates (2026-11-30) [closed]
+- [PR #119] chore(deps-dev): bump the npm-minor-patch group across 1 directory with 2 updates (2026-11-30) [closed]
+- [PR #118] chore(deps): bump the actions-minor-patch group with 2 updates (2026-11-30) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

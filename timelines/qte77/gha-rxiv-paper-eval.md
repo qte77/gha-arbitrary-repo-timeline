@@ -13,12 +13,21 @@
 - [ISSUE #58] refactor(classifiers): single OpenAIModelSpecClassifier + SDK-backed Anthropic (2026-05-25) [open]
 - [ISSUE #55] feat: publish as GitHub Actions Marketplace composite action (2026-05-23) [open]
 - [ISSUE #14] Self-test: weekly smoke results (2026-05-11) [open]
-- [PR #135] chore(deps-dev): bump bump-my-version from 1.8.1 to 1.8.7 in the uv-version-updates group across 1 directory (2026-12-03) [open]
-- [PR #134] chore(deps): bump the actions-version-updates group with 2 updates (2026-12-03) [open]
-- [PR #131] chore(deps): bump httpx2 from 2.10.0 to 2.12.0 in the uv-security-updates group across 1 directory (2026-11-29) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #144] feat(release): v0.8.1 (2026-12-12) [closed]
+- [PR #143] fix(deps): install bump-my-version on Python 3.11+ only so wcmatch can take its security fix (2026-12-12) [closed]
+- [PR #142] chore(deps): bump bracex from 2.6 to 3.0 in the uv-security-updates group across 1 directory (2026-12-11) [closed]
+- [PR #141] chore(deps): bump the actions-version-updates group across 1 directory with 3 updates (2026-12-10) [closed]
+- [PR #135] chore(deps-dev): bump bump-my-version from 1.8.1 to 1.8.7 in the uv-version-updates group across 1 directory (2026-12-03) [closed]
+- [PR #134] chore(deps): bump the actions-version-updates group with 2 updates (2026-12-03) [closed]
+- [PR #131] chore(deps): bump httpx2 from 2.10.0 to 2.12.0 in the uv-security-updates group across 1 directory (2026-11-29) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

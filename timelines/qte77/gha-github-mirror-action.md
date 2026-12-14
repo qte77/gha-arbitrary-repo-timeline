@@ -5,17 +5,27 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #71] feat: optional metadata export (issues, PRs, comments, releases) (2026-12-10) [open]
 - [ISSUE #41] feat: mirror modes — authenticated source, GitHub target, router (2026-09-09) [open]
 - [ISSUE #11] Full rollout: populate config/repos.yaml with all qte77 repos (2026-03-24) [open]
 - [ISSUE #10] Test mirror-all with real accounts (single repo) (2026-03-24) [open]
 - [ISSUE #9] Add GITLAB_PAT + CODEBERG_PAT as repo secrets (2026-03-24) [open]
 - [ISSUE #8] Create Codeberg account + setup (2026-03-24) [open]
 - [ISSUE #7] Create GitLab account + setup (2026-03-24) [open]
+- [PR #70] chore(deps): bump qte77/.github/.github/workflows/tag-release.yml from 5ab0cecea3fee43a9c8f5858f7970a088313115e to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-08) [open]
+- [PR #69] chore(deps): bump qte77/.github/.github/workflows/publish-release.yml from 5ab0cecea3fee43a9c8f5858f7970a088313115e to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-08) [open]
+- [PR #68] chore(deps): bump qte77/.github/.github/workflows/bump-version.yml from 1aca0d7a65544327646027b7bce8393508578852 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-08) [open]
 - [PR #67] chore(deps): bump DavidAnson/markdownlint-cli2-action from 23.0.0 to 25.1.0 (2026-12-01) [open]
 - [PR #66] chore(deps): bump the github-codeql-action group with 2 updates (2026-11-24) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #72] docs(plan): defer metadata export (#71) (2026-12-10) [closed]
+
+</details>
 
 <details><summary>2026-11-23</summary>
 

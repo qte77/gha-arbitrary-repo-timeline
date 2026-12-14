@@ -5,10 +5,18 @@
 <!-- open-section-start -->
 ## Open
 
-- [PR #118] chore(deps): bump the codeql-action group with 3 updates (2026-12-02) [open]
+_No open issues or PRs._
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #120] chore(release): bump 2.4.0 → 2.4.1 (2026-12-12) [closed]
+- [PR #119] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 3c640766af5a07e671ad1e904f620c0ef6811597 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-09) [closed]
+- [PR #118] chore(deps): bump the codeql-action group across 1 directory with 3 updates (2026-12-02) [closed]
+
+</details>
 
 <details><summary>2026-11-30</summary>
 

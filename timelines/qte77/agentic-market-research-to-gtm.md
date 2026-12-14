@@ -12,6 +12,12 @@
 
 ## History
 
+<details><summary>2026-12-14</summary>
+
+- [PR #35] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 1aca0d7a65544327646027b7bce8393508578852 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-08) [closed]
+
+</details>
+
 <details><summary>2026-12-07</summary>
 
 - [ISSUE #31] Remove .devcontainer/ and add a `make setup` target for the polyforge host (2026-11-30) [closed]
