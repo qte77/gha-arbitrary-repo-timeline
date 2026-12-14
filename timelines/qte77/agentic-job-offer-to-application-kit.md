@@ -6,6 +6,7 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #562] refresh: confirm an ad is closed at its source, not only by corpus delisting (2026-12-13) [open]
 - [ISSUE #545] feat(trends): aggregate salary bands per role family - DEFERRED (2026-11-30) [open]
 - [ISSUE #544] feat(trends): certification demand counts for career pages - DEFERRED (2026-11-30) [open]
 - [ISSUE #468] decision pre-filter: follow-ups (shared decide(), per-lane questions, re-validation) (2026-10-28) [open]
@@ -24,6 +25,15 @@
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #561] chore(deps): bump the python-deps group with 3 updates (2026-12-10) [closed]
+- [PR #560] chore(ci): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the github-actions group (2026-12-10) [closed]
+- [PR #559] docs: headless workflow agents read an outside results dir (tested) (2026-12-07) [closed]
+- [PR #558] fix(agents): jd-reader ignores requests relayed mid-run (2026-12-07) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

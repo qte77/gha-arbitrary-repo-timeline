@@ -8,11 +8,22 @@
 - [ISSUE #107] feat(arxiv): align output CSV schema with downstream eval action (2026-05-20) [open]
 - [ISSUE #98] Add weekly SVG visualization (bash+awk, GH light/dark) (2026-05-20) [open]
 - [ISSUE #69] Add chemRxiv support (separate fetcher behind SERVER dispatch) (2026-05-06) [open]
-- [PR #274] Chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 3c640766af5a07e671ad1e904f620c0ef6811597 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-03) [open]
-- [PR #273] Chore(deps): bump the codeql-action group with 3 updates (2026-12-03) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #288] chore: update ./data/medrxiv (2026-12-14) [closed]
+- [PR #287] chore: update ./data/biorxiv (2026-12-14) [closed]
+- [PR #286] chore: update ./data/medrxiv (2026-12-14) [closed]
+- [PR #285] chore: update ./data/biorxiv (2026-12-14) [closed]
+- [PR #284] chore: update ./data/arxiv (2026-12-14) [closed]
+- [PR #283] Chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the actions-version-updates group (2026-12-10) [closed]
+- [PR #274] Chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 3c640766af5a07e671ad1e904f620c0ef6811597 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-03) [closed]
+- [PR #273] Chore(deps): bump the codeql-action group across 1 directory with 3 updates (2026-12-03) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

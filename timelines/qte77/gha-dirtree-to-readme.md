@@ -5,14 +5,22 @@
 <!-- open-section-start -->
 ## Open
 
-- [PR #131] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-06) [open]
-- [PR #130] chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 (2026-12-06) [open]
-- [PR #127] chore(deps): bump github/codeql-action/init from 4.39.3 to 4.39.5 (2026-11-29) [open]
-- [PR #125] chore(deps): bump github/codeql-action/autobuild from 4.39.3 to 4.39.5 (2026-11-29) [open]
-- [PR #124] chore(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.5 (2026-11-29) [open]
+- [PR #134] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 211883188e9cac2d13239d3ae240ce7c6d87bd5e to 7b5ca50c6cdc0a7d02a908685811abffbc89b163 (2026-12-13) [open]
+- [PR #133] chore(deps): bump the codeql-action group with 3 updates (2026-12-13) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #132] ci(codeql): move init, autobuild and analyze to v4.39.5 together (2026-12-11) [closed]
+- [PR #131] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-06) [closed]
+- [PR #130] chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 (2026-12-06) [closed]
+- [PR #127] chore(deps): bump github/codeql-action/init from 4.39.3 to 4.39.5 (2026-11-29) [closed]
+- [PR #125] chore(deps): bump github/codeql-action/autobuild from 4.39.3 to 4.39.5 (2026-11-29) [closed]
+- [PR #124] chore(deps): bump github/codeql-action/analyze from 4.39.3 to 4.39.5 (2026-11-29) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

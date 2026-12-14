@@ -8,17 +8,28 @@
 
 - [ISSUE #563] Collect daily SPY options open-interest levels (plan 011) (2026-11-22) [open]
 - [ISSUE #418] feat(backtest): private-repo cache so point-in-time statement history stops aging out (2026-09-25) [open]
-- [PR #581] chore(universe): refresh aggregated-scores-worst preset (2026-12-06) [open]
-- [PR #580] chore(universe): refresh aggregated-scores-best preset (2026-12-06) [open]
-- [PR #579] docs: update SBOM (2026-12-06) [open]
-- [PR #578] chore(ci): Bump the github-actions group across 1 directory with 5 updates (2026-12-03) [open]
-- [PR #577] chore(deps): Bump the python-deps group across 1 directory with 3 updates (2026-12-03) [open]
-- [PR #575] chore(universe): refresh aggregated-scores-worst preset (2026-11-29) [open]
-- [PR #574] chore(universe): refresh aggregated-scores-best preset (2026-11-29) [open]
-- [PR #573] docs: update SBOM (2026-11-29) [open]
+- [PR #587] chore(universe): refresh aggregated-scores-worst preset (2026-12-13) [open]
+- [PR #586] chore(universe): refresh aggregated-scores-best preset (2026-12-13) [open]
+- [PR #585] docs: update SBOM (2026-12-13) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [PR #584] docs: update SBOM (2026-12-11) [closed]
+- [PR #583] chore(ci): Bump the github-actions group across 1 directory with 6 updates (2026-12-10) [closed]
+- [PR #582] chore(deps): Bump the python-deps group across 1 directory with 4 updates (2026-12-10) [closed]
+- [PR #581] chore(universe): refresh aggregated-scores-worst preset (2026-12-06) [closed]
+- [PR #580] chore(universe): refresh aggregated-scores-best preset (2026-12-06) [closed]
+- [PR #579] docs: update SBOM (2026-12-06) [closed]
+- [PR #578] chore(ci): Bump the github-actions group across 1 directory with 5 updates (2026-12-03) [closed]
+- [PR #577] chore(deps): Bump the python-deps group across 1 directory with 3 updates (2026-12-03) [closed]
+- [PR #575] chore(universe): refresh aggregated-scores-worst preset (2026-11-29) [closed]
+- [PR #574] chore(universe): refresh aggregated-scores-best preset (2026-11-29) [closed]
+- [PR #573] docs: update SBOM (2026-11-29) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

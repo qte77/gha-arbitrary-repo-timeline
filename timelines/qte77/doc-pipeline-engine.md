@@ -9,23 +9,36 @@
 - [ISSUE #306] ci: watch tools: arXiv paper eval and upstream release/licence watch (2026-12-03) [open]
 - [ISSUE #305] docs(landscape): add Baidu Unlimited-OCR (v1, v2) to ingest.md §1 extraction backends (2026-12-03) [open]
 - [ISSUE #304] docs(landscape): add ExtractBench Pro (arXiv 2611.33791) to process.md §6 and flag ExtractBench as vendor-authored (2026-12-03) [open]
-- [ISSUE #303] Follow-ups to #301: pin installs, frozen sync, make -n safety, -j order, lychee chain (2026-12-02) [open]
 - [ISSUE #220] docs(landscape)+eval: evaluate PageIndex as a third RAG-indexing paradigm (process.md §4) (2026-10-09) [open]
 - [ISSUE #197] docs(landscape)+eval: benchmark GLiFormer as GLiNER2/NuExtract3 alternative (process.md §3 + §6) (2026-09-19) [open]
 - [ISSUE #196] docs(landscape): Jev / TypeSafe System One — record don't-adopt decision (2026-09-19) [open]
 - [ISSUE #142] feat: add a pipeline UI (estate vanilla-TS + Vite + qte77/brand) (2026-06-22) [open]
 - [ISSUE #140] chore: evaluate committing a redistribution-clean sample subset (supersede ADR-0010?) (2026-06-22) [open]
 - [ISSUE #63] Run-4 prototype results — 8-variant external + 2-pipeline comparison (2026-04-27) [open]
-- [PR #307] docs: update SBOM (2026-12-06) [open]
-- [PR #302] docs: update SBOM (2026-12-02) [open]
-- [PR #299] docs: update SBOM (2026-11-30) [open]
-- [PR #297] chore(deps): Bump the actions-version-updates group across 1 directory with 3 updates (2026-11-30) [open]
-- [PR #296] docs: update SBOM (2026-11-29) [open]
-- [PR #295] docs: update SBOM (2026-11-26) [open]
-- [PR #293] docs: update SBOM (2026-11-26) [open]
+- [PR #315] docs: update SBOM (2026-12-13) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [ISSUE #311] Pin lychee and Claude Code in `make setup` (2026-12-10) [closed]
+- [ISSUE #303] Follow-ups to #301: pin installs, frozen sync, make -n safety, -j order, lychee chain (2026-12-02) [closed]
+- [PR #314] docs: update SBOM (2026-12-11) [closed]
+- [PR #313] docs: update SBOM (2026-12-11) [closed]
+- [PR #312] fix(make): pin lychee and Claude Code in make setup (2026-12-11) [closed]
+- [PR #310] docs: update SBOM (2026-12-10) [closed]
+- [PR #309] fix(make): pin setup installers, one frozen sync, safe make -n and -j (2026-12-10) [closed]
+- [PR #308] chore(deps): Bump the actions-version-updates group across 1 directory with 5 updates (2026-12-07) [closed]
+- [PR #307] docs: update SBOM (2026-12-06) [closed]
+- [PR #302] docs: update SBOM (2026-12-02) [closed]
+- [PR #299] docs: update SBOM (2026-11-30) [closed]
+- [PR #297] chore(deps): Bump the actions-version-updates group across 1 directory with 3 updates (2026-11-30) [closed]
+- [PR #296] docs: update SBOM (2026-11-29) [closed]
+- [PR #295] docs: update SBOM (2026-11-26) [closed]
+- [PR #293] docs: update SBOM (2026-11-26) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 

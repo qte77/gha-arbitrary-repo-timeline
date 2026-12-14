@@ -9,7 +9,6 @@
 - [ISSUE #116] Retire per-repo devcontainers: the polyforge host runs `make setup` in each repo (2026-11-30) [open]
 - [ISSUE #106] Multi-session steering: closed session hierarchy, inbound settings per role, merge-gate script (2026-11-13) [open]
 - [ISSUE #104] Actions-policy script: report tag-pinned uses: refs and settings drift, apply on request (2026-11-12) [open]
-- [ISSUE #103] Estate sweep: mark Dependabot alerts already fixed on the default branch (2026-11-12) [open]
 - [ISSUE #94] Port the cloud-session lane scripts (wave, goal, salvage, salvage-pr) into scripts/ (2026-10-29) [open]
 - [ISSUE #92] cc-parallel.sh follow-ups after #91: cost field, budget cap, concurrency, ad-hoc permission mode, resume (2026-10-24) [open]
 - [ISSUE #88] config: repos.conf and contributions.json disagree; pending tasks lack issue anchors (2026-10-03) [open]
@@ -21,6 +20,17 @@
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-14</summary>
+
+- [ISSUE #103] Estate sweep: mark Dependabot alerts already fixed on the default branch (2026-11-12) [closed]
+- [PR #131] feat(estate-status): fixed-on-main check for npm package-lock.json (2026-12-11) [closed]
+- [PR #130] fix(deps): bump minimatch to 11.0.10 in package-lock (GHSA-3924-r96c-gp9w) (2026-12-10) [closed]
+- [PR #129] fix(setup_repos): drop the devcontainer.json fallback (2026-12-10) [closed]
+- [PR #128] chore(ci): bump the github-actions group with 2 updates (2026-12-08) [closed]
+- [PR #127] docs: least-privilege token setup (2026-12-07) [closed]
+
+</details>
 
 <details><summary>2026-12-07</summary>
 
