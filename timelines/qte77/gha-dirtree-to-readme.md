@@ -5,11 +5,25 @@
 <!-- open-section-start -->
 ## Open
 
-- [PR #134] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 211883188e9cac2d13239d3ae240ce7c6d87bd5e to 7b5ca50c6cdc0a7d02a908685811abffbc89b163 (2026-12-13) [open]
-- [PR #133] chore(deps): bump the codeql-action group with 3 updates (2026-12-13) [open]
+_No open issues or PRs._
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-21</summary>
+
+- [PR #142] ci: run pytest with a read-only token and a strict lock file (2026-12-18) [closed]
+- [PR #141] ci: run pytest when only uv.lock changes (2026-12-18) [closed]
+- [PR #140] build: wait 3 days for new packages instead of a fixed date (2026-12-18) [closed]
+- [PR #139] chore(deps): bump the github-actions group with 6 updates (2026-12-18) [closed]
+- [PR #138] ci: monthly grouped Dependabot PRs, no checks on branch pushes (2026-12-18) [closed]
+- [PR #137] fix(ci): run one Pages deploy at a time (2026-12-16) [closed]
+- [PR #136] fix(ci): build and deploy Pages in two jobs (2026-12-15) [closed]
+- [PR #135] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-14) [closed]
+- [PR #134] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 211883188e9cac2d13239d3ae240ce7c6d87bd5e to 7b5ca50c6cdc0a7d02a908685811abffbc89b163 (2026-12-13) [closed]
+- [PR #133] chore(deps): bump the codeql-action group with 3 updates (2026-12-13) [closed]
+
+</details>
 
 <details><summary>2026-12-14</summary>
 

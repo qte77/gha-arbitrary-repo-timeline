@@ -10,6 +10,16 @@
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [PR #42] chore(deps): bump the actions-version-updates group with 6 updates (2026-12-18) [closed]
+- [PR #41] ci: monthly grouped Dependabot PRs, no checks on branch pushes (2026-12-18) [closed]
+- [PR #40] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-14) [closed]
+- [PR #39] docs(readme): pin the usage example to v0.2.0 and keep it current (2026-12-14) [closed]
+- [PR #38] chore(release): bump 0.1.0 → 0.2.0 (2026-12-14) [closed]
+
+</details>
+
 <details><summary>2026-12-14</summary>
 
 - [PR #37] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 5dfff1f73ac7241ef37b6103e04d2a8373ff68a4 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-05) [closed]

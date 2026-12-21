@@ -12,6 +12,14 @@
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [PR #38] ci: monthly grouped Dependabot PRs (2026-12-18) [closed]
+- [PR #37] chore(claude): keep AGENTS.md as the only agent instruction file (2026-12-16) [closed]
+- [PR #36] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-15) [closed]
+
+</details>
+
 <details><summary>2026-12-14</summary>
 
 - [PR #35] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 1aca0d7a65544327646027b7bce8393508578852 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-08) [closed]

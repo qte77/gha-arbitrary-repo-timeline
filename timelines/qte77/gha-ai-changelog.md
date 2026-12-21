@@ -5,13 +5,23 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #71] Image targets: push_image gets no tag when the tag exists; README lacks the image targets and variables (2026-12-19) [open]
 - [ISSUE #62] Follow-ups to #61: pin act/gh downloads, temp-dir cleanup, install dir, Dockerfile, venv (2026-12-01) [open]
 - [ISSUE #39] docs: adopt README doc-structure canon (2026-06-21) [open]
-- [PR #66] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 211883188e9cac2d13239d3ae240ce7c6d87bd5e to 7b5ca50c6cdc0a7d02a908685811abffbc89b163 (2026-12-13) [open]
-- [PR #65] chore(deps): bump the codeql-action group with 3 updates (2026-12-13) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-21</summary>
+
+- [PR #70] fix(make): stop recipes at the first failing command (2026-12-18) [closed]
+- [PR #69] chore(deps): bump the github-actions group with 6 updates (2026-12-18) [closed]
+- [PR #68] ci: monthly grouped Dependabot PRs, no checks on branch pushes (2026-12-18) [closed]
+- [PR #67] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-14) [closed]
+- [PR #66] chore(deps): bump qte77/.github/.github/workflows/lint-md-links.yml from 211883188e9cac2d13239d3ae240ce7c6d87bd5e to 7b5ca50c6cdc0a7d02a908685811abffbc89b163 (2026-12-13) [closed]
+- [PR #65] chore(deps): bump the codeql-action group with 3 updates (2026-12-13) [closed]
+
+</details>
 
 <details><summary>2026-12-14</summary>
 

@@ -13,6 +13,16 @@
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [PR #346] chore(deps): Bump the github-actions group with 5 updates (2026-12-18) [closed]
+- [PR #345] ci: monthly Dependabot PRs (2026-12-18) [closed]
+- [PR #344] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-15) [closed]
+- [PR #343] chore(deps): Bump the github-actions group with 2 updates (2026-12-15) [closed]
+- [PR #342] chore: update timelines (2026-12-14) [closed]
+
+</details>
+
 <details><summary>2026-12-14</summary>
 
 - [PR #341] chore(deps): Bump the github-actions group across 1 directory with 3 updates (2026-12-08) [closed]

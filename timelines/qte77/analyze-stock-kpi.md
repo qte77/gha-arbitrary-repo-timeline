@@ -8,12 +8,37 @@
 
 - [ISSUE #563] Collect daily SPY options open-interest levels (plan 011) (2026-11-22) [open]
 - [ISSUE #418] feat(backtest): private-repo cache so point-in-time statement history stops aging out (2026-09-25) [open]
-- [PR #587] chore(universe): refresh aggregated-scores-worst preset (2026-12-13) [open]
-- [PR #586] chore(universe): refresh aggregated-scores-best preset (2026-12-13) [open]
-- [PR #585] docs: update SBOM (2026-12-13) [open]
+- [PR #606] ci: read the cache repo name from a secret (2026-12-20) [open]
+- [PR #605] chore(universe): refresh aggregated-scores-worst preset (2026-12-20) [open]
+- [PR #604] chore(universe): refresh aggregated-scores-best preset (2026-12-20) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-21</summary>
+
+- [ISSUE #328] build(ui): automate sync of vendored qte77 ui-kit (eyerest.css / a11y.css / theme.js) (2026-06-25) [closed]
+- [PR #603] chore(ci): Bump the github-actions group with 2 updates (2026-12-18) [closed]
+- [PR #602] chore(deps): Bump vite from 8.4.3 to 8.4.4 in /ui in the ui-deps group (2026-12-18) [closed]
+- [PR #601] ci: monthly Dependabot PRs (2026-12-18) [closed]
+- [PR #600] ci(lint): install markdownlint without install scripts (2026-12-17) [closed]
+- [PR #599] chore(deps): Bump the ui-deps group across 1 directory with 11 updates (2026-12-17) [closed]
+- [PR #598] chore(ci): Bump the github-actions group with 3 updates (2026-12-17) [closed]
+- [PR #597] chore(make): install the npm tools without install scripts (2026-12-16) [closed]
+- [PR #596] chore(changelog): drop the fragment about the removed SBOM workflow (2026-12-16) [closed]
+- [PR #595] chore(data): keep only results/ on the data branch (2026-12-16) [closed]
+- [PR #594] chore(deps): Bump the ui-deps group in /ui with 9 updates (2026-12-16) [closed]
+- [PR #593] build(ui): commit the npm lock file and install from it (2026-12-16) [closed]
+- [PR #592] chore(ci): Bump the github-actions group across 1 directory with 2 updates (2026-12-16) [closed]
+- [PR #591] chore(deps): Bump the python-deps group across 1 directory with 2 updates (2026-12-16) [closed]
+- [PR #590] chore(sbom): stop committing generated SBOMs (2026-12-16) [closed]
+- [PR #589] chore(claude): keep AGENTS.md as the only agent instruction file (2026-12-16) [closed]
+- [PR #588] fix(ci): build and deploy Pages in two jobs (2026-12-15) [closed]
+- [PR #587] chore(universe): refresh aggregated-scores-worst preset (2026-12-13) [closed]
+- [PR #586] chore(universe): refresh aggregated-scores-best preset (2026-12-13) [closed]
+- [PR #585] docs: update SBOM (2026-12-13) [closed]
+
+</details>
 
 <details><summary>2026-12-14</summary>
 

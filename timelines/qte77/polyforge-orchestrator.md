@@ -15,11 +15,22 @@
 - [ISSUE #71] research: extend WakaTime capture beyond VSCode (shell hooks for agent activity) (2026-05-26) [open]
 - [ISSUE #69] orcahand-warmup: contribution sprint (deferred) (2026-05-22) [open]
 - [ISSUE #65] design: clarify MEMORY.md role vs AGENT_LEARNINGS.md in compound learning infra (2026-05-02) [open]
+- [ISSUE #133] Document business-API credential injection via Codespaces secrets (2026-04-26) [open]
+- [ISSUE #132] Wire containerEnv in devcontainer.json to forward GH_PAT and alias GH_TOKEN (2026-04-26) [open]
 - [ISSUE #39] chore: migrate license to Apache-2.0 — HybridRAG-eval (2026-04-13) [open]
 - [ISSUE #36] docs: document PAT scope requirements for contrib_setup (2026-04-05) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-21</summary>
+
+- [PR #136] fix(cc-parallel): option handling, result slots, exit cap, bare mode for security presets (2026-12-20) [closed]
+- [PR #135] chore(ci): bump the github-actions group with 2 updates (2026-12-18) [closed]
+- [PR #134] ci: monthly Dependabot PRs (2026-12-18) [closed]
+- [PR #80] chore(devcontainer): add docker-in-docker; drop GH_TOKEN env mapping (2026-07-22) [closed]
+
+</details>
 
 <details><summary>2026-12-14</summary>
 

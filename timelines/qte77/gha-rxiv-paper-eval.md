@@ -17,6 +17,15 @@
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [PR #148] chore(deps): bump the actions-version-updates group with 5 updates (2026-12-18) [closed]
+- [PR #147] ci: monthly grouped Dependabot PRs (2026-12-18) [closed]
+- [PR #146] chore(deps-dev): bump the uv-version-updates group with 2 updates (2026-12-17) [closed]
+- [PR #145] chore(deps): bump the actions-version-updates group with 2 updates (2026-12-17) [closed]
+
+</details>
+
 <details><summary>2026-12-14</summary>
 
 - [PR #144] feat(release): v0.8.1 (2026-12-12) [closed]

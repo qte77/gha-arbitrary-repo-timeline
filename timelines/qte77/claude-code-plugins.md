@@ -5,6 +5,11 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #373] python-dev: README pins sentence, pin test YAML forms, manual bump for scaffold Dependabot PRs (2026-12-19) [open]
+- [ISSUE #364] statusline: 9 estate repos run a stale copy that shows compact@84% instead of 17% (2026-12-16) [open]
+- [ISSUE #362] docs-generator: a relative plugin path with a leading dash runs the project's own run-pandoc.sh (2026-12-16) [open]
+- [ISSUE #360] Research Monitor: actionable findings (2026-12-16) (2026-12-16) [open]
+- [ISSUE #347] Agent-tooling leads: worktree cleanup guards (walle), entity diffs (sem), fastsh (2026-12-14) [open]
 - [ISSUE #339] rules: three learnings handed over from a consumer repo (evidence for read-discipline and fetch guidance) (2026-12-11) [open]
 - [ISSUE #337] rtk hook: multi-file cat is rewritten to a command that fails (evidence for hygiene plan row 30) (2026-12-11) [open]
 - [ISSUE #333] Research Monitor: actionable findings (2026-12-09) (2026-12-09) [open]
@@ -32,12 +37,46 @@
 - [ISSUE #125] refactor: consider merging security-audit into codebase-tools (2026-04-21) [open]
 - [ISSUE #101] Evaluate Graphify for skill dependency graph and cross-plugin analysis (2026-04-09) [open]
 - [ISSUE #75] cc-voice: implement STT via Moonshine (/listen) (2026-04-05) [open]
-- [PR #340] ci: bump the github-actions group with 4 updates (2026-12-13) [open]
-- [PR #332] feat(workspace): ask only for risky git push forms (2026-12-08) [open]
-- [PR #328] docs: align governance templates with AGENTS-only canon (2026-12-05) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-21</summary>
+
+- [ISSUE #370] python-dev: pin the actions in the scaffolded workflows to commit SHAs (2026-12-18) [closed]
+- [ISSUE #359] docs-generator: a leading dash in a folder name becomes a pandoc option, and diagram names are checked late (2026-12-16) [closed]
+- [ISSUE #357] docs-generator: make writeup runs parts of project file names as code (2026-12-16) [closed]
+- [ISSUE #207] unattended-execution.md: plan+handoff pair is stale — plans-only is current convention (2026-09-01) [closed]
+- [PR #372] fix(python-dev): pin the scaffolded workflows' actions to commit SHAs (2026-12-18) [closed]
+- [PR #371] fix(python-dev): use the uv ecosystem, respect dependabot.yml (2026-12-18) [closed]
+- [PR #369] feat(python-dev): monthly, grouped Dependabot scaffold (2026-12-18) [closed]
+- [PR #368] ci: bump the github-actions group with 6 updates (2026-12-18) [closed]
+- [PR #367] ci: monthly Dependabot PRs for GitHub Actions (2026-12-18) [closed]
+- [PR #366] docs(rules): correct the compaction rules and add question and disk limits (2026-12-16) [closed]
+- [PR #365] fix(cc-meta): drop the MEMORY.md seed hook, correct command texts (2026-12-16) [closed]
+- [PR #363] chore(claude): keep AGENTS.md as the only agent instruction file (2026-12-16) [closed]
+- [PR #361] fix(docs-generator): take dash paths as paths and check diagram names first (2026-12-16) [closed]
+- [PR #358] fix(docs-generator): take project file names as text in the Makefile (2026-12-16) [closed]
+- [PR #356] fix(docs-generator): quote the plugin path, stop on a failed diagram (2026-12-16) [closed]
+- [PR #355] fix(docs-generator): make the PDF commands work as written (2026-12-15) [closed]
+- [PR #354] feat(rules): add shared rule for CI jobs that run an agent (2026-12-15) [closed]
+- [PR #353] fix(hooks): quote the plugin path in nine more plugins (2026-12-15) [closed]
+- [PR #352] fix(make): fail validate on a broken JSON file (2026-12-15) [closed]
+- [PR #351] ci: run the Claude CLI's install script by name in the PR gate (2026-12-15) [closed]
+- [PR #350] ci(pr-gate): install the Claude Code CLI from a lockfile Dependabot reads (2026-12-15) [closed]
+- [PR #349] chore(release): bump 3.9.0 → 4.0.0 (2026-12-15) [closed]
+- [PR #348] docs: prepare the v4.0.0 changelog and compatibility line (2026-12-14) [closed]
+- [PR #346] feat(gha-dev): merge-pinned.py serial merge lane pinned to reviewed heads (2026-12-14) [closed]
+- [PR #345] chore(settings): guard AGENTS.md instead of CLAUDE.md and drop the mv ask in the templates (2026-12-14) [closed]
+- [PR #344] docs(rules): split arc planning out of unattended-execution (2026-12-14) [closed]
+- [PR #343] docs(rules): claim-verification: falsify before dismissing, re-verify after compaction (2026-12-14) [closed]
+- [PR #342] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-14) [closed]
+- [PR #341] docs(rules): owner decisions go through the question dialog (2026-12-14) [closed]
+- [PR #340] ci: bump the github-actions group with 4 updates (2026-12-13) [closed]
+- [PR #332] feat(workspace): ask only for risky git push forms (2026-12-08) [closed]
+- [PR #328] docs: align governance templates with AGENTS-only canon (2026-12-05) [closed]
+
+</details>
 
 <details><summary>2026-12-14</summary>
 

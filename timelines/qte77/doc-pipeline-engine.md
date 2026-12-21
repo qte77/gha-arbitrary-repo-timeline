@@ -6,6 +6,7 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #317] Evaluate OCRmyPDF pre-pass and Ontology Anything structured output (2026-12-14) [open]
 - [ISSUE #306] ci: watch tools: arXiv paper eval and upstream release/licence watch (2026-12-03) [open]
 - [ISSUE #305] docs(landscape): add Baidu Unlimited-OCR (v1, v2) to ingest.md §1 extraction backends (2026-12-03) [open]
 - [ISSUE #304] docs(landscape): add ExtractBench Pro (arXiv 2611.33791) to process.md §6 and flag ExtractBench as vendor-authored (2026-12-03) [open]
@@ -15,10 +16,31 @@
 - [ISSUE #142] feat: add a pipeline UI (estate vanilla-TS + Vite + qte77/brand) (2026-06-22) [open]
 - [ISSUE #140] chore: evaluate committing a redistribution-clean sample subset (supersede ADR-0010?) (2026-06-22) [open]
 - [ISSUE #63] Run-4 prototype results — 8-variant external + 2-pipeline comparison (2026-04-27) [open]
-- [PR #315] docs: update SBOM (2026-12-13) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-21</summary>
+
+- [ISSUE #166] evaluate pypdf vs pdfplumber/pdfminer.six for born-digital PDF text (2026-06-29) [closed]
+- [PR #331] fix(make): stop recipes at the first failing command (2026-12-18) [closed]
+- [PR #330] chore(deps): Bump the actions-version-updates group with 7 updates (2026-12-18) [closed]
+- [PR #329] ci: monthly Dependabot PRs (2026-12-18) [closed]
+- [PR #328] chore(changelog): drop the fragment about the removed SBOM workflow (2026-12-16) [closed]
+- [PR #327] chore(sbom): stop committing generated SBOMs (2026-12-16) [closed]
+- [PR #326] chore(claude): keep AGENTS.md as the only agent instruction file (2026-12-16) [closed]
+- [PR #325] ci(sbom): run on push only when the Python dependencies change (2026-12-16) [closed]
+- [PR #324] docs: update SBOM (2026-12-16) [closed]
+- [PR #323] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-16) [closed]
+- [PR #322] docs: update SBOM (2026-12-16) [closed]
+- [PR #321] docs: update SBOM (2026-12-16) [closed]
+- [PR #320] fix(ci): run one Pages deploy at a time (2026-12-16) [closed]
+- [PR #319] docs: update SBOM (2026-12-15) [closed]
+- [PR #318] fix(ci): build and deploy Pages in two jobs (2026-12-15) [closed]
+- [PR #316] chore(deps): Bump the actions-version-updates group with 4 updates (2026-12-14) [closed]
+- [PR #315] docs: update SBOM (2026-12-13) [closed]
+
+</details>
 
 <details><summary>2026-12-14</summary>
 
