@@ -10,6 +10,13 @@ _No open issues or PRs._
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [PR #15] ci: monthly grouped Dependabot PRs (2026-12-18) [closed]
+- [PR #14] fix(ci): limit the workflow token to contents read (2026-12-16) [closed]
+
+</details>
+
 <details><summary>2026-11-23</summary>
 
 - [PR #13] ci: run on macos-15 instead of the deprecated macos-14 (2026-11-22) [closed]

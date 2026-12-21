@@ -10,6 +10,16 @@ _No open issues or PRs._
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [PR #125] chore(deps): bump the github-actions group with 6 updates (2026-12-18) [closed]
+- [PR #124] ci: monthly grouped Dependabot PRs (2026-12-18) [closed]
+- [PR #123] chore(deps): bump qte77/gha-contribution-ascii from 2.4.0 to 2.4.1 (2026-12-16) [closed]
+- [PR #122] chore(deps): bump the codeql-action group with 3 updates (2026-12-16) [closed]
+- [PR #121] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-14) [closed]
+
+</details>
+
 <details><summary>2026-12-14</summary>
 
 - [PR #120] chore(release): bump 2.4.0 → 2.4.1 (2026-12-12) [closed]

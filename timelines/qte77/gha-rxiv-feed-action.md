@@ -5,12 +5,35 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #297] Turning on INCLUDE_CITATIONS on a CSV with the old arXiv header writes 12 cells under 9 columns (2026-12-17) [open]
+- [ISSUE #293] Feed runs can still miss papers and finish green: other servers' API errors, empty arXiv replies, page cap (2026-12-15) [open]
 - [ISSUE #107] feat(arxiv): align output CSV schema with downstream eval action (2026-05-20) [open]
 - [ISSUE #98] Add weekly SVG visualization (bash+awk, GH light/dark) (2026-05-20) [open]
 - [ISSUE #69] Add chemRxiv support (separate fetcher behind SERVER dispatch) (2026-05-06) [open]
+- [PR #299] fix(arxiv): rename the old arXiv header before widening it for citations (2026-12-17) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-21</summary>
+
+- [ISSUE #289] Feed run finishes green when the arXiv API fails, leaving a week empty (2026-W50) (2026-12-15) [closed]
+- [PR #306] chore: update ./data/biorxiv (2026-12-21) [closed]
+- [PR #305] chore: update ./data/arxiv (2026-12-21) [closed]
+- [PR #304] chore: update ./data/medrxiv (2026-12-21) [closed]
+- [PR #303] chore: update ./data/biorxiv (2026-12-21) [closed]
+- [PR #302] chore: update ./data/arxiv (2026-12-21) [closed]
+- [PR #301] Chore(deps): bump the actions-version-updates group with 6 updates (2026-12-18) [closed]
+- [PR #300] ci: monthly grouped Dependabot PRs (2026-12-18) [closed]
+- [PR #298] docs(scripts): correct the usage line of migrate_csv_schema.py (2026-12-17) [closed]
+- [PR #296] chore(release): bump 0.3.0 → 0.4.0 (2026-12-17) [closed]
+- [PR #295] docs: list the SocArxiv top-level subjects (2026-12-17) [closed]
+- [PR #294] Chore(deps): bump the codeql-action group with 3 updates (2026-12-17) [closed]
+- [PR #292] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-15) [closed]
+- [PR #291] fix(arxiv): fail the job when the API fails, after saving the rows (#289) (2026-12-15) [closed]
+- [PR #290] chore: update ./data/arxiv (2026-12-15) [closed]
+
+</details>
 
 <details><summary>2026-12-14</summary>
 

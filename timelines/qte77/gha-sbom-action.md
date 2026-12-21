@@ -10,6 +10,16 @@
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [PR #61] chore(deps): Bump the actions-version-updates group across 1 directory with 6 updates (2026-12-18) [closed]
+- [PR #60] ci: monthly grouped Dependabot PRs, no checks on branch pushes (2026-12-18) [closed]
+- [PR #59] chore(deps): Bump the actions-version-updates group with 4 updates (2026-12-18) [closed]
+- [PR #58] chore(deps): Bump the codeql-action group with 2 updates (2026-12-18) [closed]
+- [PR #57] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-15) [closed]
+
+</details>
+
 <details><summary>2026-12-14</summary>
 
 - [PR #54] chore(deps): Bump the actions-version-updates group across 1 directory with 2 updates (2026-11-27) [closed]

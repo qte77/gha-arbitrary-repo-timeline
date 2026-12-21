@@ -5,19 +5,58 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #159] Research input: Moving Atoms (scan to BIM, revisits a #153 drop) and World Labs' Atlas (2026-12-12) [open]
-- [ISSUE #158] research input: OpenAI x Mazda Astra (simulation agents, drag-up case) and Molitor's engineering-agents video (2026-12-11) [open]
-- [ISSUE #153] research input: 13 engineering-AI leads from a screenshot triage, for landscape and benchmarking docs (2026-12-04) [open]
-- [ISSUE #152] Doc graph (as in ai-agents-research): when and how to adopt it (2026-12-04) [open]
-- [ISSUE #151] research input: Gradon, a commercial AEC agent, for landscape-bim § 3.7 (2026-12-03) [open]
+- [ISSUE #173] Upstream release watch (weekly) (2026-12-19) [open]
 - [ISSUE #150] ci: watch tools: upstream release/licence watch and arXiv paper eval (2026-12-03) [open]
 - [ISSUE #97] BENCH — label the 30 pilot runs blind (owner) (2026-11-13) [open]
 - [ISSUE #94] BENCH-3 — benchmark design upgrades (band recompute test, control STLs, intent-only briefs, second rater, provenance, held-out set) (2026-11-13) [open]
 - [ISSUE #25] MB — BIM preflight (IFC), data-gated (2026-10-06) [open]
 - [ISSUE #17] M3 — Adoption (wire so101/i3mega to the gauge) (2026-09-19) [open]
+- [PR #187] fix(viewer): the orbit canvas follows the page's dark theme (2026-12-19) [open]
+- [PR #185] fix(viewer): the orbit canvas follows the page's dark theme (2026-12-19) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-21</summary>
+
+- [ISSUE #159] Research input: Moving Atoms (scan to BIM, revisits a #153 drop) and World Labs' Atlas (2026-12-12) [closed]
+- [ISSUE #158] research input: OpenAI x Mazda Astra (simulation agents, drag-up case) and Molitor's engineering-agents video (2026-12-11) [closed]
+- [ISSUE #153] research input: 13 engineering-AI leads from a screenshot triage, for landscape and benchmarking docs (2026-12-04) [closed]
+- [ISSUE #152] Doc graph (as in ai-agents-research): when and how to adopt it (2026-12-04) [closed]
+- [ISSUE #151] research input: Gradon, a commercial AEC agent, for landscape-bim § 3.7 (2026-12-03) [closed]
+- [PR #193] bench(m3): record part 7 (dpette_tip_release) (2026-12-20) [closed]
+- [PR #192] bench(m3): record parts 5-6 and owner gate G1 (2026-12-20) [closed]
+- [PR #191] feat(site): rebuild the 16 M3 reports with the 3D orbit (2026-12-20) [closed]
+- [PR #190] docs(plans): add plan 006 for the M3 orbit rebuild and the rest of the review (2026-12-20) [closed]
+- [PR #189] bench(m3): record the owner's part 4 answer (dpette_handle unsure) (2026-12-20) [closed]
+- [PR #188] docs: record the 2026-12-19 merges, M3 progress and the VERBOSE switch (2026-12-20) [closed]
+- [PR #186] fix(site): link the brand stylesheet instead of copying it (2026-12-19) [closed]
+- [PR #184] feat(site): add a plain text list of every landscape graph node (2026-12-19) [closed]
+- [PR #183] feat(site): make the landscape graph readable and name the legend sections (2026-12-19) [closed]
+- [PR #182] docs(reference): rendering libraries reference (2026-12-19) [closed]
+- [PR #181] bench(m3): owner answers for parts 1-3 and an advisory lead check for parts 4-16 (2026-12-19) [closed]
+- [PR #180] feat(watch): post one comment with a run's news (plan 001 WATCH) (2026-12-19) [closed]
+- [PR #179] docs(plan): record HASH as merged in #178 (2026-12-19) [closed]
+- [PR #178] feat(report): record the mesh SHA-256 in report.json and report.html (plan 001 HASH) (2026-12-19) [closed]
+- [PR #177] docs(plan): close plan 005 after G1b merged (2026-12-19) [closed]
+- [PR #176] fix(site): commit the sample reports' orbit meshes so Pages serves them (2026-12-19) [closed]
+- [PR #175] feat(site): landscape graph page with vendored vis-network 9.1.6 (plan 005 G1b) (2026-12-19) [closed]
+- [PR #174] docs(plan): record the wave 1 merges and the first WATCH runs (2026-12-19) [closed]
+- [PR #172] ci(watch): weekly upstream release and licence watch for the CAD and BIM tools (plan 001 WATCH) (2026-12-19) [closed]
+- [PR #171] feat(report): opt-in interactive orbit via caxgauge check --orbit (plan 001 ORBIT) (2026-12-19) [closed]
+- [PR #170] feat(theme): brand kit tokens and dark mode for the report and Pages (plan 001 THEME) (2026-12-19) [closed]
+- [PR #169] feat(graph): build doc-graph.json from the landscape entry index (plan 005 G1a) (2026-12-19) [closed]
+- [PR #168] docs(plan): record the pause point and four owner decisions (2026-12-18) [closed]
+- [PR #167] docs(plan): make plan 005 ready for parallel workers under /tmp (2026-12-18) [closed]
+- [PR #166] docs(bench): record three papers where passing the visible checks was not enough (2026-12-18) [closed]
+- [PR #165] docs(landscape): record the screenshot inbox findings and the LEAP71 update (2026-12-18) [closed]
+- [PR #164] docs(landscape): record the leads routed through issues 151, 153, 158 and 159 (2026-12-18) [closed]
+- [PR #163] docs(bench): list the environment variables launch.sh reads (2026-12-18) [closed]
+- [PR #162] chore(claude): keep AGENTS.md as the only agent instruction file (2026-12-16) [closed]
+- [PR #161] chore(deps): Bump astral-sh/uv from 0.13.13 to 0.13.15 in /bench/fly (2026-12-14) [closed]
+- [PR #160] chore(ci): Bump the github-actions group with 2 updates (2026-12-14) [closed]
+
+</details>
 
 <details><summary>2026-12-14</summary>
 

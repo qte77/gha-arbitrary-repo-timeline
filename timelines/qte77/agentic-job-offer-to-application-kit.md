@@ -26,6 +26,18 @@
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [ISSUE #54] chore: full L1 org-settings apply (branch protection + broader SHA allowlist) (2026-06-14) [closed]
+- [PR #568] chore(deps): bump hypothesis from 6.173.3 to 6.174.1 in the python-deps group (2026-12-18) [closed]
+- [PR #567] ci: monthly Dependabot PRs, no checks on branch pushes (2026-12-18) [closed]
+- [PR #566] chore(deps): bump the python-deps group with 3 updates (2026-12-17) [closed]
+- [PR #565] chore(ci): bump the github-actions group with 6 updates (2026-12-17) [closed]
+- [PR #564] chore(claude): keep AGENTS.md as the only agent instruction file (2026-12-16) [closed]
+- [PR #563] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-15) [closed]
+
+</details>
+
 <details><summary>2026-12-14</summary>
 
 - [PR #561] chore(deps): bump the python-deps group with 3 updates (2026-12-10) [closed]

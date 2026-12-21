@@ -18,6 +18,21 @@
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [ISSUE #75] oraAi: non-crosswalked checks and all recommendation/details text are dropped (2026-10-06) [closed]
+- [PR #133] chore(deps-dev): bump @cloudflare/workers-types from 5.20261209.1 to 5.20261214.1 in /worker in the npm-deps group across 1 directory (2026-12-18) [closed]
+- [PR #132] chore(deps): bump the github-actions group with 2 updates (2026-12-18) [closed]
+- [PR #131] ci: monthly grouped Dependabot PRs (2026-12-18) [closed]
+- [PR #130] chore(claude): keep AGENTS.md as the only agent instruction file (2026-12-16) [closed]
+- [PR #129] ci(scan): delete the scan PR branch after its auto-merge; supersede open scan PRs (2026-12-14) [closed]
+- [PR #128] chore(deps): bump the worker-npm-minor-patch group in /worker with 3 updates (2026-12-14) [closed]
+- [PR #127] chore(deps): bump the actions-minor-patch group with 2 updates (2026-12-14) [closed]
+- [PR #126] chore(deps-dev): bump @types/node from 24.19.4 to 24.19.5 in the npm-minor-patch group (2026-12-14) [closed]
+- [PR #125] chore(scan): update scan results (2026-12-14) [closed]
+
+</details>
+
 <details><summary>2026-12-14</summary>
 
 - [PR #124] chore(scan): update scan results (2026-12-12) [closed]

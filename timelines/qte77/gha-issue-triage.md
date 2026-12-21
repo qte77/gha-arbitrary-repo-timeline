@@ -13,6 +13,16 @@
 
 ## History
 
+<details><summary>2026-12-21</summary>
+
+- [PR #160] chore(deps): Bump the github-actions group with 7 updates (2026-12-18) [closed]
+- [PR #159] ci: monthly Dependabot PRs (2026-12-18) [closed]
+- [PR #158] chore(claude): keep AGENTS.md as the only agent instruction file (2026-12-16) [closed]
+- [PR #157] chore(deps): Bump the github-actions group with 3 updates (2026-12-14) [closed]
+- [PR #156] ci(lint): pin the shared lint-md-links workflow to qte77/.github v0.1.4 (2026-12-14) [closed]
+
+</details>
+
 <details><summary>2026-12-14</summary>
 
 - [PR #155] ci: add dependency review on pull requests (2026-12-12) [closed]

@@ -16,7 +16,7 @@
 - [PR #69] chore(deps): bump qte77/.github/.github/workflows/publish-release.yml from 5ab0cecea3fee43a9c8f5858f7970a088313115e to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-08) [open]
 - [PR #68] chore(deps): bump qte77/.github/.github/workflows/bump-version.yml from 1aca0d7a65544327646027b7bce8393508578852 to 211883188e9cac2d13239d3ae240ce7c6d87bd5e (2026-12-08) [open]
 - [PR #67] chore(deps): bump DavidAnson/markdownlint-cli2-action from 23.0.0 to 25.1.0 (2026-12-01) [open]
-- [PR #66] chore(deps): bump the github-codeql-action group with 2 updates (2026-11-24) [open]
+- [PR #66] chore(deps): bump the github-codeql-action group across 1 directory with 2 updates (2026-11-24) [open]
 <!-- open-section-end -->
 
 ## History
