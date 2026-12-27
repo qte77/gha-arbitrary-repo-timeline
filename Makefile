@@ -9,6 +9,7 @@ endif
 
 .SILENT:
 .ONESHELL:
+.SHELLFLAGS := -ec
 .PHONY: setup_dev setup_shellcheck setup_shfmt lint_sh format_sh format_sh_check test validate help
 .DEFAULT_GOAL := help
 

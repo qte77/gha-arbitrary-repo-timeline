@@ -22,6 +22,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+### Fixed
+
+- `Makefile`: recipes run with `.SHELLFLAGS := -ec`. Under `.ONESHELL` make checked only a recipe's last
+  command, so in `setup_dev` a failed `setup_shellcheck` or `setup_shfmt` went unnoticed; now the first
+  failing command stops the recipe (qte77/qte77#262)
+
 ## [0.2.0] - 2026-11-14
 
 ### Added
