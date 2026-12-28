@@ -15,6 +15,17 @@
 
 ## History
 
+<details><summary>2026-12-28</summary>
+
+- [PR #312] chore: update ./data/medrxiv (2026-12-28) [closed]
+- [PR #311] chore: update ./data/biorxiv (2026-12-28) [closed]
+- [PR #310] chore: update ./data/arxiv (2026-12-28) [closed]
+- [PR #309] chore: update ./data/medrxiv (2026-12-28) [closed]
+- [PR #308] chore: update ./data/biorxiv (2026-12-28) [closed]
+- [PR #307] chore: update ./data/arxiv (2026-12-28) [closed]
+
+</details>
+
 <details><summary>2026-12-21</summary>
 
 - [ISSUE #289] Feed run finishes green when the arXiv API fails, leaving a week empty (2026-W50) (2026-12-15) [closed]

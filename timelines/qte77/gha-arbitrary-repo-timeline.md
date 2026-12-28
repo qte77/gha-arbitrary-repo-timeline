@@ -13,6 +13,13 @@
 
 ## History
 
+<details><summary>2026-12-28</summary>
+
+- [PR #348] fix(make): stop recipes on the first failing command (.SHELLFLAGS := -ec) (2026-12-26) [closed]
+- [PR #347] chore: update timelines (2026-12-21) [closed]
+
+</details>
+
 <details><summary>2026-12-21</summary>
 
 - [PR #346] chore(deps): Bump the github-actions group with 5 updates (2026-12-18) [closed]

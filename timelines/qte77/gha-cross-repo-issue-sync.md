@@ -10,6 +10,13 @@
 
 ## History
 
+<details><summary>2026-12-28</summary>
+
+- [PR #109] fix(make): quiet make test returns bats' exit code (2026-12-27) [closed]
+- [PR #108] fix(make): stop recipes on the first failing command (.SHELLFLAGS := -ec) (2026-12-26) [closed]
+
+</details>
+
 <details><summary>2026-12-21</summary>
 
 - [PR #107] chore(deps): bump the actions-version-updates group with 5 updates (2026-12-18) [closed]

@@ -5,24 +5,69 @@
 <!-- open-section-start -->
 ## Open
 
-- [ISSUE #453] render_session: report a polling challenge's status under networkidle, like #446 (2026-12-20) [open]
-- [ISSUE #452] browser_args flag guards miss single-dash spellings (-proxy-server) (2026-12-20) [open]
-- [ISSUE #451] WebRTC can expose the real IP when a user proxy is set (no block_internal) (2026-12-20) [open]
-- [ISSUE #429] docs: delete or archive the shipped plans and handoffs 001-008 (2026-12-16) [open]
+- [ISSUE #490] proxy: accept socks5:// and https:// proxy URLs (today http:// only) (2026-12-27) [open]
 - [ISSUE #368] bench: measure polyfetch tier by tier on String's 100-URL benchmark and compare with hosted vendors (2026-12-11) [open]
 - [ISSUE #366] feat: opt-in third-party fallbacks: --reader-fallback (Jina Reader) and a bring-your-own hosted-vendor recipe (2026-12-11) [open]
 - [ISSUE #335] tracker: bot checks and fallbacks (#329–#333, #313, #59): owner decisions and order of work (2026-12-09) [open]
 - [ISSUE #330] proposal: Camoufox (patched Firefox) as an opt-in fallback for bot checks; no fingerprint spoofing in polyfetch itself (2026-12-09) [open]
 - [ISSUE #311] render: read-only interaction mode for surveying untrusted pages (abort non-GET and off-page navigation) + hover/scroll/mouse capture helpers (2026-11-27) [open]
-- [ISSUE #292] Persistent browser profile (user_data_dir) for session continuity across runs (2026-11-12) [open]
-- [ISSUE #282] Analyse a page's embedded video: find the media URL, download it, extract frames (2026-11-12) [open]
 - [ISSUE #183] E2E: headless Chromium crashes (SIGSEGV / page-crash) under resource pressure on repeated runs (2026-07-21) [open]
 - [ISSUE #144] Add a reusable headless ui-check helper (dedupe across consumers) (2026-07-11) [open]
-- [ISSUE #59] feat(fetch): --manual flag that hands over to a headed takeover when every tier hits a challenge (2026-06-22) [open]
-- [PR #454] test(proxy): cover https CONNECT, HTTPS_PROXY and the browser tier (#228 follow-ups) (2026-12-20) [open]
+- [PR #493] chore(release): bump 0.19.0 -> 0.20.0 (2026-12-27) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-28</summary>
+
+- [ISSUE #483] fix: audit URL parsing for malformed input (urlsplit/urljoin ValueError), skip or refuse instead of crashing (2026-12-26) [closed]
+- [ISSUE #478] patchright: a 2xx challenge page behind --wait-for-* fails as a timeout, not a block (2026-12-25) [closed]
+- [ISSUE #474] ci(docker): camoufox build hits the anonymous GitHub API rate limit in camoufox fetch (2026-12-24) [closed]
+- [ISSUE #460] test(e2e): polling-challenge test's 10 s bound counts browser start-up and flakes (2026-12-22) [closed]
+- [ISSUE #457] Browser tier: keep WebRTC off UDP when only HTTP(S)_PROXY is set (if Chromium honours it) (2026-12-22) [closed]
+- [ISSUE #453] render_session: report a polling challenge's status under networkidle, like #446 (2026-12-20) [closed]
+- [ISSUE #452] browser_args flag guards miss single-dash spellings (-proxy-server) (2026-12-20) [closed]
+- [ISSUE #451] WebRTC can expose the real IP when a user proxy is set (no block_internal) (2026-12-20) [closed]
+- [ISSUE #429] docs: delete or archive the shipped plans and handoffs 001-008 (2026-12-16) [closed]
+- [ISSUE #292] Persistent browser profile (user_data_dir) for session continuity across runs (2026-11-12) [closed]
+- [ISSUE #282] Analyse a page's embedded video: find the media URL, download it, extract frames (2026-11-12) [closed]
+- [ISSUE #59] feat(fetch): --manual flag that hands over to a headed takeover when every tier hits a challenge (2026-06-22) [closed]
+- [PR #494] docs: folder sweep — archive finished plans, fix stale lines (2026-12-27) [closed]
+- [PR #492] feat(cli): doctor prints available memory and warns below 2 GiB (#183) (2026-12-27) [closed]
+- [PR #491] docs(using): put a local converter in front of a SOCKS5 or TLS proxy (#490) (2026-12-27) [closed]
+- [PR #489] docs(landscape): add #368 runs 4 and 5a-5d, correct the challenge reading (2026-12-27) [closed]
+- [PR #488] fix(bench): stop before the first URL when Chromium does not start (#368) (2026-12-27) [closed]
+- [PR #487] feat(bench): #368 benchmark harness in contrib with make bench (2026-12-27) [closed]
+- [PR #486] fix(urls): skip or refuse malformed URLs instead of a bare ValueError (#483) (2026-12-26) [closed]
+- [PR #485] chore(release): bump 0.18.0 -> 0.19.0 (2026-12-26) [closed]
+- [PR #484] fix(patchright): a challenge page behind a render wait is a block, not a timeout (#478) (2026-12-26) [closed]
+- [PR #482] feat(discovery): list a page's or HAR's embedded video URLs (#282) (2026-12-26) [closed]
+- [PR #481] test(e2e): a persistent profile still records a real .webm (#292) (2026-12-26) [closed]
+- [PR #480] fix(docker): pass the job token to camoufox fetch as a build secret (#474) (2026-12-26) [closed]
+- [PR #479] feat(session): keep a browser profile across runs with user_data_dir (#292) (2026-12-25) [closed]
+- [PR #477] chore(release): bump 0.17.2 -> 0.18.0 (2026-12-25) [closed]
+- [PR #476] feat(cli): add fetch --manual to hand a blocked fetch to a person (#59) (2026-12-25) [closed]
+- [PR #475] feat(cli): add --read-only and --block-internal to fetch (#311) (2026-12-24) [closed]
+- [PR #473] chore(ci): group Docker updates and drop labels the repo doesn't have (2026-12-24) [closed]
+- [PR #472] chore(docker): bump uv to 0.14.0 and refresh the python and debian digests (2026-12-24) [closed]
+- [PR #471] chore(docker): bump debian from `501494a` to `c6d4cef` (2026-12-24) [closed]
+- [PR #470] chore(docker): bump astral-sh/uv from 0.13.17 to 0.14.0 (2026-12-24) [closed]
+- [PR #469] chore(docker): bump python from `f0fa218` to `e7eb637` (2026-12-24) [closed]
+- [PR #468] chore(deps): bump the python-deps group across 1 directory with 2 updates (2026-12-24) [closed]
+- [PR #467] chore(ci): bump qte77/.github/.github/workflows/lint-md-links.yml from f3b53acaa9b124a07a3e08ae882e3f010120df07 to 58b6a654ae7a4dddbb115ac661f9968fdc4a6348 in the github-actions group (2026-12-24) [closed]
+- [PR #466] test(e2e): check the read_only guard on real Chromium (#311) (2026-12-23) [closed]
+- [PR #465] docs: delete the shipped plans and handoffs 001-008 (#429) (2026-12-23) [closed]
+- [PR #464] chore(release): bump 0.17.1 -> 0.17.2 (2026-12-23) [closed]
+- [PR #463] fix(render): keep WebRTC off UDP behind an environment proxy (#457) (2026-12-23) [closed]
+- [PR #462] chore(release): bump 0.17.0 -> 0.17.1 (2026-12-22) [closed]
+- [PR #461] test(e2e): raise the polling-challenge bound past browser start-up (#460) (2026-12-22) [closed]
+- [PR #459] fix(render_session): name a 4xx/5xx status when the load-state wait times out (#453) (2026-12-22) [closed]
+- [PR #458] fix(render): refuse single-dash proxy and WebRTC flags in browser_args (#452) (2026-12-22) [closed]
+- [PR #456] docs(architecture): note the WebRTC policy under a caller proxy (#451) (2026-12-22) [closed]
+- [PR #455] fix(patchright): keep WebRTC off unproxied UDP with a caller proxy (#451) (2026-12-22) [closed]
+- [PR #454] test(proxy): cover https CONNECT, HTTPS_PROXY and the browser tier (#228 follow-ups) (2026-12-20) [closed]
+
+</details>
 
 <details><summary>2026-12-21</summary>
 

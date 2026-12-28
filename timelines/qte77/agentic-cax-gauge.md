@@ -6,16 +6,62 @@
 ## Open
 
 - [ISSUE #173] Upstream release watch (weekly) (2026-12-19) [open]
-- [ISSUE #150] ci: watch tools: upstream release/licence watch and arXiv paper eval (2026-12-03) [open]
 - [ISSUE #97] BENCH — label the 30 pilot runs blind (owner) (2026-11-13) [open]
 - [ISSUE #94] BENCH-3 — benchmark design upgrades (band recompute test, control STLs, intent-only briefs, second rater, provenance, held-out set) (2026-11-13) [open]
 - [ISSUE #25] MB — BIM preflight (IFC), data-gated (2026-10-06) [open]
 - [ISSUE #17] M3 — Adoption (wire so101/i3mega to the gauge) (2026-09-19) [open]
-- [PR #187] fix(viewer): the orbit canvas follows the page's dark theme (2026-12-19) [open]
-- [PR #185] fix(viewer): the orbit canvas follows the page's dark theme (2026-12-19) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-28</summary>
+
+- [ISSUE #150] ci: watch tools: upstream release/licence watch and arXiv paper eval (2026-12-03) [closed]
+- [PR #234] docs: keep the gauge's landscape decisions; the CAx research lives in ai-agents-research (2026-12-27) [closed]
+- [PR #233] docs(plans): note in plans 006 and 007 that PR #187 merged (2026-12-27) [closed]
+- [PR #232] docs(reference): check scan-to-BIM claims, re-test world models and splats (2026-12-27) [closed]
+- [PR #231] docs(plan): name the CodeFactor cause and fix for #187 (2026-12-27) [closed]
+- [PR #230] docs(reference): re-read GUI automation at source, add two adjacent leads (2026-12-27) [closed]
+- [PR #229] chore(lint): force-exclude site/ in Ruff, so CodeFactor skips bench scripts (2026-12-27) [closed]
+- [PR #228] docs(reference): correct Allplan's MCP count, link the agent-integration table (2026-12-27) [closed]
+- [PR #227] docs: add GLOSSARY.md, the project's terms in one line each (2026-12-27) [closed]
+- [PR #226] docs(reference): cite Bonsai's own pages in the BIM landscape (2026-12-27) [closed]
+- [PR #225] docs(plan): mark plan 008 closed in the docs map and plan 001 (2026-12-26) [closed]
+- [PR #224] docs(reference): CAE solver releases read at source (plan 008 follow-up) (2026-12-26) [closed]
+- [PR #223] docs(reference): landscape hub refresh, index rows and pointers; close plan 008 (row 7) (2026-12-26) [closed]
+- [PR #222] docs(reference): adjacent re-sweep, agent skills and Revit MCP wording (plan 008 row 4) (2026-12-26) [closed]
+- [PR #221] docs(reference): BIM landscape refresh, IFC toolchain and Bonsai MCP bridges (plan 008 row 5) (2026-12-26) [closed]
+- [PR #220] docs(reference): BIM vendors Bentley, Nemetschek, Trimble (plan 008 row 2) (2026-12-26) [closed]
+- [PR #219] docs(reference): CAE refresh, solver releases and MCP servers (plan 008 row 3) (2026-12-26) [closed]
+- [PR #218] docs(reference): eight 2026 CAD benchmarks (plan 008 row 6) (2026-12-26) [closed]
+- [PR #217] docs(plan): plan 008, refresh the reference landscape (2026-12-26) [closed]
+- [PR #216] docs(reference): rendering libraries, section view built; sizes and counts (2026-12-26) [closed]
+- [PR #215] chore: drop a machine path from three sample reports and a repeated import (2026-12-26) [closed]
+- [PR #214] docs(plan): G1 answered, views seen in both; VIEWS struck, plan 007 done (2026-12-26) [closed]
+- [PR #213] docs(plan): G1 asked, not answered yet (2026-12-26) [closed]
+- [PR #212] feat(cli): --intent and --section switches, and the pipette-mount sample (#17) (2026-12-26) [closed]
+- [PR #211] feat(viewer): a section view, one plane cut through the part (#17) (2026-12-26) [closed]
+- [PR #210] feat(report): the intent table, claimed by the design, not checked (#17) (2026-12-26) [closed]
+- [PR #209] docs(plan): plan 001 handoff and plan 007 state after the build started (2026-12-26) [closed]
+- [PR #208] docs(readme): M3 review done, the two views next (2026-12-25) [closed]
+- [PR #207] docs(plan): plan 007 for the intent and section views (2026-12-25) [closed]
+- [PR #206] docs(plan): record the M3 decision rule outcome: build both views (2026-12-24) [closed]
+- [PR #205] bench(m3): record the owner's answer for part 16 (tool_dock) (2026-12-24) [closed]
+- [PR #204] bench(m3): record the owner's answer for part 15 (tool_cone_robot) (2026-12-24) [closed]
+- [PR #203] bench(m3): record the owner's answers for parts 13-14 (tool_changer.py) (2026-12-24) [closed]
+- [PR #202] docs(landscape): EPLAN, QElectroTech and EPLAN MCP servers (adjacent, low) (2026-12-24) [closed]
+- [PR #201] bench(m3): record the owner's answer for part 12 (pipette_mount.py) (2026-12-24) [closed]
+- [PR #200] docs(changelog): M3 answers for parts 4-11 (2026-12-23) [closed]
+- [PR #199] bench(m3): record the owner's answer for part 11 (gripper_tips.py) (2026-12-22) [closed]
+- [PR #198] bench(m3): record the owner's answer for part 10 (tip_rack_holder.py) (2026-12-22) [closed]
+- [PR #197] bench(m3): record the owner's answer for part 9 (plate_holder.py) (2026-12-22) [closed]
+- [PR #196] bench(m3): record the owner's answer for part 8 (tip_ejection_bar.py) (2026-12-22) [closed]
+- [PR #195] chore(deps): Bump astral-sh/uv from 0.13.15 to 0.14.0 in /bench/fly (2026-12-21) [closed]
+- [PR #194] chore(ci): Bump the github-actions group with 3 updates (2026-12-21) [closed]
+- [PR #187] fix(viewer): the orbit canvas follows the page's dark theme (2026-12-19) [closed]
+- [PR #185] fix(viewer): the orbit canvas follows the page's dark theme (2026-12-19) [closed]
+
+</details>
 
 <details><summary>2026-12-21</summary>
 
