@@ -6,6 +6,7 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #333] Run the engine as a small service: FastAPI, container image, Terraform for Azure (2026-12-27) [open]
 - [ISSUE #317] Evaluate OCRmyPDF pre-pass and Ontology Anything structured output (2026-12-14) [open]
 - [ISSUE #306] ci: watch tools: arXiv paper eval and upstream release/licence watch (2026-12-03) [open]
 - [ISSUE #305] docs(landscape): add Baidu Unlimited-OCR (v1, v2) to ingest.md §1 extraction backends (2026-12-03) [open]
@@ -19,6 +20,12 @@
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-28</summary>
+
+- [PR #332] chore(deps): Bump wcmatch from 11.2 to 13.0 in the uv group across 1 directory (2026-12-22) [closed]
+
+</details>
 
 <details><summary>2026-12-21</summary>
 

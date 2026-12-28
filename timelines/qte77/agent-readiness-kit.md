@@ -18,6 +18,12 @@
 
 ## History
 
+<details><summary>2026-12-28</summary>
+
+- [PR #134] chore(scan): update scan results (2026-12-21) [closed]
+
+</details>
+
 <details><summary>2026-12-21</summary>
 
 - [ISSUE #75] oraAi: non-crosswalked checks and all recommendation/details text are dropped (2026-10-06) [closed]

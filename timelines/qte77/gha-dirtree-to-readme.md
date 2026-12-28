@@ -10,6 +10,12 @@ _No open issues or PRs._
 
 ## History
 
+<details><summary>2026-12-28</summary>
+
+- [PR #143] fix(deps): bump locked wcmatch to 13.0.2 for GHSA-5fhc-4v76-7q52 (2026-12-26) [closed]
+
+</details>
+
 <details><summary>2026-12-21</summary>
 
 - [PR #142] ci: run pytest with a read-only token and a strict lock file (2026-12-18) [closed]

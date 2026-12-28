@@ -12,6 +12,12 @@
 
 ## History
 
+<details><summary>2026-12-28</summary>
+
+- [PR #39] fix(make): stop a recipe at its first failing command (2026-12-26) [closed]
+
+</details>
+
 <details><summary>2026-12-21</summary>
 
 - [PR #38] ci: monthly grouped Dependabot PRs (2026-12-18) [closed]

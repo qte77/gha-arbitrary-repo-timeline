@@ -5,6 +5,7 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #374] Research Monitor: actionable findings (2026-12-23) (2026-12-23) [open]
 - [ISSUE #373] python-dev: README pins sentence, pin test YAML forms, manual bump for scaffold Dependabot PRs (2026-12-19) [open]
 - [ISSUE #364] statusline: 9 estate repos run a stale copy that shows compact@84% instead of 17% (2026-12-16) [open]
 - [ISSUE #362] docs-generator: a relative plugin path with a leading dash runs the project's own run-pandoc.sh (2026-12-16) [open]
@@ -40,6 +41,14 @@
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-28</summary>
+
+- [PR #377] feat(commit-helper): block private email addresses in git and gh calls (2026-12-27) [closed]
+- [PR #376] chore(docs-governance): sync README template with the qte77 canon (2026-12-27) [closed]
+- [PR #375] docs(rules): owner questions end in the question dialog, status ticks too (2026-12-27) [closed]
+
+</details>
 
 <details><summary>2026-12-21</summary>
 

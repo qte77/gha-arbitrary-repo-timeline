@@ -6,6 +6,7 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #575] Pillow 13.0.0: update when 13.1.0 is released (Dependabot alert 55) (2026-12-27) [open]
 - [ISSUE #562] refresh: confirm an ad is closed at its source, not only by corpus delisting (2026-12-13) [open]
 - [ISSUE #545] feat(trends): aggregate salary bands per role family - DEFERRED (2026-11-30) [open]
 - [ISSUE #544] feat(trends): certification demand counts for career pages - DEFERRED (2026-11-30) [open]
@@ -25,6 +26,25 @@
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-28</summary>
+
+- [ISSUE #368] docs(ADR-0002): scope hand-captured JDs out of source tiering + record their freshness blind spot (2026-08-10) [closed]
+- [ISSUE #348] evidence library: stale lane-angle set silently degrades tailor grounding (mlAngle/fdeAngle missing) (2026-07-22) [closed]
+- [ISSUE #347] tailor: DESC_CAP=4000 truncates the JD the tailor pass is grounded in (2026-07-22) [closed]
+- [PR #580] fix(guards): read every added line in the contact data check (2026-12-27) [closed]
+- [PR #579] ci(links): skip badge images in the link check (2026-12-27) [closed]
+- [PR #578] docs: use neutral employer labels in plans and notes (2026-12-27) [closed]
+- [PR #577] feat(ui): show keyword share of new ads instead of raw counts (2026-12-27) [closed]
+- [PR #576] feat(guards): check what gets published and committed (2026-12-27) [closed]
+- [PR #574] docs(roadmap): move shipped work out of Next (2026-12-27) [closed]
+- [PR #573] feat(sources): keep the job type a feed states (2026-12-26) [closed]
+- [PR #572] feat(freelance): private freelancermap reader, off by default (2026-12-26) [closed]
+- [PR #571] docs(sources): record five freelance sites in the source tiers (2026-12-26) [closed]
+- [PR #570] docs(sources): record five freelance sites in the source tiers (2026-12-25) [closed]
+- [PR #569] chore(deps): bump wcmatch from 11.2 to 13.0 (2026-12-22) [closed]
+
+</details>
 
 <details><summary>2026-12-21</summary>
 

@@ -26,148 +26,166 @@
   <a xlink:href="https://github.com/qte77/polyfetch-scrape">
     <line class="axis" x1="30" y1="180" x2="750" y2="180"/>
     <g class="day" transform="translate(30,0)">
-      <rect class="bar-pr-merged" x="0" y="172.0" width="28" height="8.0"><title>2026-11-20 pr-merged: 2</title></rect>
-      <rect class="bar-pr-opened" x="0" y="168.0" width="28" height="4.0"><title>2026-11-20 pr-opened: 1</title></rect>
-      <title>2026-11-20 total: 3</title>
-    </g>
-    <g class="day" transform="translate(60,0)">
-      <rect class="bar-pr-merged" x="0" y="176.0" width="28" height="4.0"><title>2026-11-21 pr-merged: 1</title></rect>
-      <rect class="bar-pr-opened" x="0" y="172.0" width="28" height="4.0"><title>2026-11-21 pr-opened: 1</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="168.0" width="28" height="4.0"><title>2026-11-21 issue-resolved: 1</title></rect>
-      <rect class="bar-issue-opened" x="0" y="160.0" width="28" height="8.0"><title>2026-11-21 issue-opened: 2</title></rect>
-      <title>2026-11-21 total: 5</title>
-    </g>
-    <g class="day" transform="translate(90,0)">
-      <rect class="bar-pr-merged" x="0" y="156.0" width="28" height="24.0"><title>2026-11-22 pr-merged: 6</title></rect>
-      <rect class="bar-pr-opened" x="0" y="136.0" width="28" height="20.0"><title>2026-11-22 pr-opened: 5</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="128.0" width="28" height="8.0"><title>2026-11-22 issue-resolved: 2</title></rect>
-      <title>2026-11-22 total: 13</title>
-    </g>
-    <g class="day" transform="translate(120,0)">
-      <rect class="bar-pr-opened" x="0" y="176.0" width="28" height="4.0"><title>2026-11-26 pr-opened: 1</title></rect>
-      <title>2026-11-26 total: 1</title>
-    </g>
-    <g class="day" transform="translate(150,0)">
-      <rect class="bar-issue-opened" x="0" y="176.0" width="28" height="4.0"><title>2026-11-27 issue-opened: 1</title></rect>
+      <rect class="bar-issue-opened" x="0" y="176.0" width="25" height="4.0"><title>2026-11-27 issue-opened: 1</title></rect>
       <title>2026-11-27 total: 1</title>
     </g>
-    <g class="day" transform="translate(180,0)">
-      <rect class="bar-issue-opened" x="0" y="160.0" width="28" height="20.0"><title>2026-11-28 issue-opened: 5</title></rect>
+    <g class="day" transform="translate(57,0)">
+      <rect class="bar-issue-opened" x="0" y="160.0" width="25" height="20.0"><title>2026-11-28 issue-opened: 5</title></rect>
       <title>2026-11-28 total: 5</title>
     </g>
-    <g class="day" transform="translate(210,0)">
-      <rect class="bar-pr-merged" x="0" y="176.0" width="28" height="4.0"><title>2026-11-29 pr-merged: 1</title></rect>
-      <rect class="bar-pr-opened" x="0" y="172.0" width="28" height="4.0"><title>2026-11-29 pr-opened: 1</title></rect>
+    <g class="day" transform="translate(84,0)">
+      <rect class="bar-pr-merged" x="0" y="176.0" width="25" height="4.0"><title>2026-11-29 pr-merged: 1</title></rect>
+      <rect class="bar-pr-opened" x="0" y="172.0" width="25" height="4.0"><title>2026-11-29 pr-opened: 1</title></rect>
       <title>2026-11-29 total: 2</title>
     </g>
-    <g class="day" transform="translate(240,0)">
-      <rect class="bar-issue-opened" x="0" y="176.0" width="28" height="4.0"><title>2026-11-30 issue-opened: 1</title></rect>
+    <g class="day" transform="translate(111,0)">
+      <rect class="bar-issue-opened" x="0" y="176.0" width="25" height="4.0"><title>2026-11-30 issue-opened: 1</title></rect>
       <title>2026-11-30 total: 1</title>
     </g>
-    <g class="day" transform="translate(270,0)">
-      <rect class="bar-pr-opened" x="0" y="176.0" width="28" height="4.0"><title>2026-12-03 pr-opened: 1</title></rect>
+    <g class="day" transform="translate(138,0)">
+      <rect class="bar-pr-opened" x="0" y="176.0" width="25" height="4.0"><title>2026-12-03 pr-opened: 1</title></rect>
       <title>2026-12-03 total: 1</title>
     </g>
-    <g class="day" transform="translate(300,0)">
-      <rect class="bar-issue-opened" x="0" y="176.0" width="28" height="4.0"><title>2026-12-04 issue-opened: 1</title></rect>
+    <g class="day" transform="translate(165,0)">
+      <rect class="bar-issue-opened" x="0" y="176.0" width="25" height="4.0"><title>2026-12-04 issue-opened: 1</title></rect>
       <title>2026-12-04 total: 1</title>
     </g>
-    <g class="day" transform="translate(330,0)">
-      <rect class="bar-pr-closed" x="0" y="176.0" width="28" height="4.0"><title>2026-12-06 pr-closed: 1</title></rect>
-      <rect class="bar-pr-merged" x="0" y="152.0" width="28" height="24.0"><title>2026-12-06 pr-merged: 6</title></rect>
-      <rect class="bar-pr-opened" x="0" y="128.0" width="28" height="24.0"><title>2026-12-06 pr-opened: 6</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="116.0" width="28" height="12.0"><title>2026-12-06 issue-resolved: 3</title></rect>
+    <g class="day" transform="translate(192,0)">
+      <rect class="bar-pr-closed" x="0" y="176.0" width="25" height="4.0"><title>2026-12-06 pr-closed: 1</title></rect>
+      <rect class="bar-pr-merged" x="0" y="152.0" width="25" height="24.0"><title>2026-12-06 pr-merged: 6</title></rect>
+      <rect class="bar-pr-opened" x="0" y="128.0" width="25" height="24.0"><title>2026-12-06 pr-opened: 6</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="116.0" width="25" height="12.0"><title>2026-12-06 issue-resolved: 3</title></rect>
       <title>2026-12-06 total: 16</title>
     </g>
-    <g class="day" transform="translate(360,0)">
-      <rect class="bar-issue-opened" x="0" y="176.0" width="28" height="4.0"><title>2026-12-08 issue-opened: 1</title></rect>
+    <g class="day" transform="translate(219,0)">
+      <rect class="bar-issue-opened" x="0" y="176.0" width="25" height="4.0"><title>2026-12-08 issue-opened: 1</title></rect>
       <title>2026-12-08 total: 1</title>
     </g>
-    <g class="day" transform="translate(390,0)">
-      <rect class="bar-pr-merged" x="0" y="152.0" width="28" height="28.0"><title>2026-12-09 pr-merged: 7</title></rect>
-      <rect class="bar-pr-opened" x="0" y="128.0" width="28" height="24.0"><title>2026-12-09 pr-opened: 6</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="108.0" width="28" height="20.0"><title>2026-12-09 issue-resolved: 5</title></rect>
-      <rect class="bar-issue-opened" x="0" y="84.0" width="28" height="24.0"><title>2026-12-09 issue-opened: 6</title></rect>
+    <g class="day" transform="translate(246,0)">
+      <rect class="bar-pr-merged" x="0" y="152.0" width="25" height="28.0"><title>2026-12-09 pr-merged: 7</title></rect>
+      <rect class="bar-pr-opened" x="0" y="128.0" width="25" height="24.0"><title>2026-12-09 pr-opened: 6</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="108.0" width="25" height="20.0"><title>2026-12-09 issue-resolved: 5</title></rect>
+      <rect class="bar-issue-opened" x="0" y="84.0" width="25" height="24.0"><title>2026-12-09 issue-opened: 6</title></rect>
       <title>2026-12-09 total: 24</title>
     </g>
-    <g class="day" transform="translate(420,0)">
-      <rect class="bar-pr-merged" x="0" y="128.0" width="28" height="52.0"><title>2026-12-10 pr-merged: 13</title></rect>
-      <rect class="bar-pr-opened" x="0" y="76.0" width="28" height="52.0"><title>2026-12-10 pr-opened: 13</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="64.0" width="28" height="12.0"><title>2026-12-10 issue-resolved: 3</title></rect>
-      <rect class="bar-issue-opened" x="0" y="44.0" width="28" height="20.0"><title>2026-12-10 issue-opened: 5</title></rect>
+    <g class="day" transform="translate(273,0)">
+      <rect class="bar-pr-merged" x="0" y="128.0" width="25" height="52.0"><title>2026-12-10 pr-merged: 13</title></rect>
+      <rect class="bar-pr-opened" x="0" y="76.0" width="25" height="52.0"><title>2026-12-10 pr-opened: 13</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="64.0" width="25" height="12.0"><title>2026-12-10 issue-resolved: 3</title></rect>
+      <rect class="bar-issue-opened" x="0" y="44.0" width="25" height="20.0"><title>2026-12-10 issue-opened: 5</title></rect>
       <title>2026-12-10 total: 34</title>
     </g>
-    <g class="day" transform="translate(450,0)">
-      <rect class="bar-pr-merged" x="0" y="152.0" width="28" height="28.0"><title>2026-12-11 pr-merged: 7</title></rect>
-      <rect class="bar-pr-opened" x="0" y="112.0" width="28" height="40.0"><title>2026-12-11 pr-opened: 10</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="92.0" width="28" height="20.0"><title>2026-12-11 issue-resolved: 5</title></rect>
-      <rect class="bar-issue-opened" x="0" y="76.0" width="28" height="16.0"><title>2026-12-11 issue-opened: 4</title></rect>
+    <g class="day" transform="translate(300,0)">
+      <rect class="bar-pr-merged" x="0" y="152.0" width="25" height="28.0"><title>2026-12-11 pr-merged: 7</title></rect>
+      <rect class="bar-pr-opened" x="0" y="112.0" width="25" height="40.0"><title>2026-12-11 pr-opened: 10</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="92.0" width="25" height="20.0"><title>2026-12-11 issue-resolved: 5</title></rect>
+      <rect class="bar-issue-opened" x="0" y="76.0" width="25" height="16.0"><title>2026-12-11 issue-opened: 4</title></rect>
       <title>2026-12-11 total: 26</title>
     </g>
-    <g class="day" transform="translate(480,0)">
-      <rect class="bar-pr-merged" x="0" y="128.0" width="28" height="52.0"><title>2026-12-12 pr-merged: 13</title></rect>
-      <rect class="bar-pr-opened" x="0" y="84.0" width="28" height="44.0"><title>2026-12-12 pr-opened: 11</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="72.0" width="28" height="12.0"><title>2026-12-12 issue-resolved: 3</title></rect>
-      <rect class="bar-issue-opened" x="0" y="68.0" width="28" height="4.0"><title>2026-12-12 issue-opened: 1</title></rect>
+    <g class="day" transform="translate(327,0)">
+      <rect class="bar-pr-merged" x="0" y="128.0" width="25" height="52.0"><title>2026-12-12 pr-merged: 13</title></rect>
+      <rect class="bar-pr-opened" x="0" y="84.0" width="25" height="44.0"><title>2026-12-12 pr-opened: 11</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="72.0" width="25" height="12.0"><title>2026-12-12 issue-resolved: 3</title></rect>
+      <rect class="bar-issue-opened" x="0" y="68.0" width="25" height="4.0"><title>2026-12-12 issue-opened: 1</title></rect>
       <title>2026-12-12 total: 28</title>
     </g>
-    <g class="day" transform="translate(510,0)">
-      <rect class="bar-pr-merged" x="0" y="160.0" width="28" height="20.0"><title>2026-12-13 pr-merged: 5</title></rect>
-      <rect class="bar-pr-opened" x="0" y="144.0" width="28" height="16.0"><title>2026-12-13 pr-opened: 4</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="140.0" width="28" height="4.0"><title>2026-12-13 issue-resolved: 1</title></rect>
+    <g class="day" transform="translate(354,0)">
+      <rect class="bar-pr-merged" x="0" y="160.0" width="25" height="20.0"><title>2026-12-13 pr-merged: 5</title></rect>
+      <rect class="bar-pr-opened" x="0" y="144.0" width="25" height="16.0"><title>2026-12-13 pr-opened: 4</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="140.0" width="25" height="4.0"><title>2026-12-13 issue-resolved: 1</title></rect>
       <title>2026-12-13 total: 10</title>
     </g>
-    <g class="day" transform="translate(540,0)">
-      <rect class="bar-pr-merged" x="0" y="136.0" width="28" height="44.0"><title>2026-12-14 pr-merged: 11</title></rect>
-      <rect class="bar-pr-opened" x="0" y="92.0" width="28" height="44.0"><title>2026-12-14 pr-opened: 11</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="68.0" width="28" height="24.0"><title>2026-12-14 issue-resolved: 6</title></rect>
-      <rect class="bar-issue-opened" x="0" y="40.0" width="28" height="28.0"><title>2026-12-14 issue-opened: 7</title></rect>
+    <g class="day" transform="translate(381,0)">
+      <rect class="bar-pr-merged" x="0" y="136.0" width="25" height="44.0"><title>2026-12-14 pr-merged: 11</title></rect>
+      <rect class="bar-pr-opened" x="0" y="92.0" width="25" height="44.0"><title>2026-12-14 pr-opened: 11</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="68.0" width="25" height="24.0"><title>2026-12-14 issue-resolved: 6</title></rect>
+      <rect class="bar-issue-opened" x="0" y="40.0" width="25" height="28.0"><title>2026-12-14 issue-opened: 7</title></rect>
       <title>2026-12-14 total: 35</title>
     </g>
-    <g class="day" transform="translate(570,0)">
-      <rect class="bar-pr-merged" x="0" y="140.0" width="28" height="40.0"><title>2026-12-15 pr-merged: 10</title></rect>
-      <rect class="bar-pr-opened" x="0" y="100.0" width="28" height="40.0"><title>2026-12-15 pr-opened: 10</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="80.0" width="28" height="20.0"><title>2026-12-15 issue-resolved: 5</title></rect>
-      <rect class="bar-issue-opened" x="0" y="64.0" width="28" height="16.0"><title>2026-12-15 issue-opened: 4</title></rect>
+    <g class="day" transform="translate(408,0)">
+      <rect class="bar-pr-merged" x="0" y="140.0" width="25" height="40.0"><title>2026-12-15 pr-merged: 10</title></rect>
+      <rect class="bar-pr-opened" x="0" y="100.0" width="25" height="40.0"><title>2026-12-15 pr-opened: 10</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="80.0" width="25" height="20.0"><title>2026-12-15 issue-resolved: 5</title></rect>
+      <rect class="bar-issue-opened" x="0" y="64.0" width="25" height="16.0"><title>2026-12-15 issue-opened: 4</title></rect>
       <title>2026-12-15 total: 29</title>
     </g>
-    <g class="day" transform="translate(600,0)">
-      <rect class="bar-pr-merged" x="0" y="136.0" width="28" height="44.0"><title>2026-12-16 pr-merged: 11</title></rect>
-      <rect class="bar-pr-opened" x="0" y="92.0" width="28" height="44.0"><title>2026-12-16 pr-opened: 11</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="80.0" width="28" height="12.0"><title>2026-12-16 issue-resolved: 3</title></rect>
-      <rect class="bar-issue-opened" x="0" y="72.0" width="28" height="8.0"><title>2026-12-16 issue-opened: 2</title></rect>
+    <g class="day" transform="translate(435,0)">
+      <rect class="bar-pr-merged" x="0" y="136.0" width="25" height="44.0"><title>2026-12-16 pr-merged: 11</title></rect>
+      <rect class="bar-pr-opened" x="0" y="92.0" width="25" height="44.0"><title>2026-12-16 pr-opened: 11</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="80.0" width="25" height="12.0"><title>2026-12-16 issue-resolved: 3</title></rect>
+      <rect class="bar-issue-opened" x="0" y="72.0" width="25" height="8.0"><title>2026-12-16 issue-opened: 2</title></rect>
       <title>2026-12-16 total: 27</title>
     </g>
-    <g class="day" transform="translate(630,0)">
-      <rect class="bar-pr-closed" x="0" y="176.0" width="28" height="4.0"><title>2026-12-17 pr-closed: 1</title></rect>
-      <rect class="bar-pr-merged" x="0" y="152.0" width="28" height="24.0"><title>2026-12-17 pr-merged: 6</title></rect>
-      <rect class="bar-pr-opened" x="0" y="120.0" width="28" height="32.0"><title>2026-12-17 pr-opened: 8</title></rect>
+    <g class="day" transform="translate(462,0)">
+      <rect class="bar-pr-closed" x="0" y="176.0" width="25" height="4.0"><title>2026-12-17 pr-closed: 1</title></rect>
+      <rect class="bar-pr-merged" x="0" y="152.0" width="25" height="24.0"><title>2026-12-17 pr-merged: 6</title></rect>
+      <rect class="bar-pr-opened" x="0" y="120.0" width="25" height="32.0"><title>2026-12-17 pr-opened: 8</title></rect>
       <title>2026-12-17 total: 15</title>
     </g>
-    <g class="day" transform="translate(660,0)">
-      <rect class="bar-pr-merged" x="0" y="164.0" width="28" height="16.0"><title>2026-12-18 pr-merged: 4</title></rect>
-      <rect class="bar-pr-opened" x="0" y="152.0" width="28" height="12.0"><title>2026-12-18 pr-opened: 3</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="144.0" width="28" height="8.0"><title>2026-12-18 issue-resolved: 2</title></rect>
-      <rect class="bar-issue-opened" x="0" y="136.0" width="28" height="8.0"><title>2026-12-18 issue-opened: 2</title></rect>
+    <g class="day" transform="translate(489,0)">
+      <rect class="bar-pr-merged" x="0" y="164.0" width="25" height="16.0"><title>2026-12-18 pr-merged: 4</title></rect>
+      <rect class="bar-pr-opened" x="0" y="152.0" width="25" height="12.0"><title>2026-12-18 pr-opened: 3</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="144.0" width="25" height="8.0"><title>2026-12-18 issue-resolved: 2</title></rect>
+      <rect class="bar-issue-opened" x="0" y="136.0" width="25" height="8.0"><title>2026-12-18 issue-opened: 2</title></rect>
       <title>2026-12-18 total: 11</title>
     </g>
-    <g class="day" transform="translate(690,0)">
-      <rect class="bar-pr-merged" x="0" y="168.0" width="28" height="12.0"><title>2026-12-19 pr-merged: 3</title></rect>
-      <rect class="bar-pr-opened" x="0" y="156.0" width="28" height="12.0"><title>2026-12-19 pr-opened: 3</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="148.0" width="28" height="8.0"><title>2026-12-19 issue-resolved: 2</title></rect>
-      <rect class="bar-issue-opened" x="0" y="144.0" width="28" height="4.0"><title>2026-12-19 issue-opened: 1</title></rect>
+    <g class="day" transform="translate(516,0)">
+      <rect class="bar-pr-merged" x="0" y="168.0" width="25" height="12.0"><title>2026-12-19 pr-merged: 3</title></rect>
+      <rect class="bar-pr-opened" x="0" y="156.0" width="25" height="12.0"><title>2026-12-19 pr-opened: 3</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="148.0" width="25" height="8.0"><title>2026-12-19 issue-resolved: 2</title></rect>
+      <rect class="bar-issue-opened" x="0" y="144.0" width="25" height="4.0"><title>2026-12-19 issue-opened: 1</title></rect>
       <title>2026-12-19 total: 9</title>
     </g>
-    <g class="day" transform="translate(720,0)">
-      <rect class="bar-pr-merged" x="0" y="176.0" width="28" height="4.0"><title>2026-12-20 pr-merged: 1</title></rect>
-      <rect class="bar-pr-opened" x="0" y="168.0" width="28" height="8.0"><title>2026-12-20 pr-opened: 2</title></rect>
-      <rect class="bar-issue-resolved" x="0" y="164.0" width="28" height="4.0"><title>2026-12-20 issue-resolved: 1</title></rect>
-      <rect class="bar-issue-opened" x="0" y="152.0" width="28" height="12.0"><title>2026-12-20 issue-opened: 3</title></rect>
+    <g class="day" transform="translate(543,0)">
+      <rect class="bar-pr-merged" x="0" y="176.0" width="25" height="4.0"><title>2026-12-20 pr-merged: 1</title></rect>
+      <rect class="bar-pr-opened" x="0" y="168.0" width="25" height="8.0"><title>2026-12-20 pr-opened: 2</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="164.0" width="25" height="4.0"><title>2026-12-20 issue-resolved: 1</title></rect>
+      <rect class="bar-issue-opened" x="0" y="152.0" width="25" height="12.0"><title>2026-12-20 issue-opened: 3</title></rect>
       <title>2026-12-20 total: 7</title>
     </g>
+    <g class="day" transform="translate(570,0)">
+      <rect class="bar-pr-merged" x="0" y="156.0" width="25" height="24.0"><title>2026-12-22 pr-merged: 6</title></rect>
+      <rect class="bar-pr-opened" x="0" y="132.0" width="25" height="24.0"><title>2026-12-22 pr-opened: 6</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="116.0" width="25" height="16.0"><title>2026-12-22 issue-resolved: 4</title></rect>
+      <rect class="bar-issue-opened" x="0" y="108.0" width="25" height="8.0"><title>2026-12-22 issue-opened: 2</title></rect>
+      <title>2026-12-22 total: 18</title>
+    </g>
+    <g class="day" transform="translate(597,0)">
+      <rect class="bar-pr-merged" x="0" y="160.0" width="25" height="20.0"><title>2026-12-23 pr-merged: 5</title></rect>
+      <rect class="bar-pr-opened" x="0" y="144.0" width="25" height="16.0"><title>2026-12-23 pr-opened: 4</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="136.0" width="25" height="8.0"><title>2026-12-23 issue-resolved: 2</title></rect>
+      <title>2026-12-23 total: 11</title>
+    </g>
+    <g class="day" transform="translate(624,0)">
+      <rect class="bar-pr-closed" x="0" y="168.0" width="25" height="12.0"><title>2026-12-24 pr-closed: 3</title></rect>
+      <rect class="bar-pr-merged" x="0" y="148.0" width="25" height="20.0"><title>2026-12-24 pr-merged: 5</title></rect>
+      <rect class="bar-pr-opened" x="0" y="116.0" width="25" height="32.0"><title>2026-12-24 pr-opened: 8</title></rect>
+      <rect class="bar-issue-opened" x="0" y="112.0" width="25" height="4.0"><title>2026-12-24 issue-opened: 1</title></rect>
+      <title>2026-12-24 total: 17</title>
+    </g>
+    <g class="day" transform="translate(651,0)">
+      <rect class="bar-pr-merged" x="0" y="168.0" width="25" height="12.0"><title>2026-12-25 pr-merged: 3</title></rect>
+      <rect class="bar-pr-opened" x="0" y="156.0" width="25" height="12.0"><title>2026-12-25 pr-opened: 3</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="152.0" width="25" height="4.0"><title>2026-12-25 issue-resolved: 1</title></rect>
+      <rect class="bar-issue-opened" x="0" y="148.0" width="25" height="4.0"><title>2026-12-25 issue-opened: 1</title></rect>
+      <title>2026-12-25 total: 8</title>
+    </g>
+    <g class="day" transform="translate(678,0)">
+      <rect class="bar-pr-merged" x="0" y="156.0" width="25" height="24.0"><title>2026-12-26 pr-merged: 6</title></rect>
+      <rect class="bar-pr-opened" x="0" y="132.0" width="25" height="24.0"><title>2026-12-26 pr-opened: 6</title></rect>
+      <rect class="bar-issue-resolved" x="0" y="112.0" width="25" height="20.0"><title>2026-12-26 issue-resolved: 5</title></rect>
+      <rect class="bar-issue-opened" x="0" y="108.0" width="25" height="4.0"><title>2026-12-26 issue-opened: 1</title></rect>
+      <title>2026-12-26 total: 18</title>
+    </g>
+    <g class="day" transform="translate(705,0)">
+      <rect class="bar-pr-merged" x="0" y="156.0" width="25" height="24.0"><title>2026-12-27 pr-merged: 6</title></rect>
+      <rect class="bar-pr-opened" x="0" y="128.0" width="25" height="28.0"><title>2026-12-27 pr-opened: 7</title></rect>
+      <rect class="bar-issue-opened" x="0" y="124.0" width="25" height="4.0"><title>2026-12-27 issue-opened: 1</title></rect>
+      <title>2026-12-27 total: 14</title>
+    </g>
   </a>
-  <text class="axis-label" x="30" y="194">2026-11-20</text>
-  <text class="axis-label" x="750" y="194" text-anchor="end">2026-12-20</text>
+  <text class="axis-label" x="30" y="194">2026-11-27</text>
+  <text class="axis-label" x="750" y="194" text-anchor="end">2026-12-27</text>
     <rect class="bar-pr-opened" x="30" y="224" width="8" height="8"/>
     <text class="legend-label" x="42" y="232">PR opened</text>
     <rect class="bar-pr-merged" x="150" y="224" width="8" height="8"/>

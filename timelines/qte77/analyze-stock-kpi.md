@@ -8,12 +8,19 @@
 
 - [ISSUE #563] Collect daily SPY options open-interest levels (plan 011) (2026-11-22) [open]
 - [ISSUE #418] feat(backtest): private-repo cache so point-in-time statement history stops aging out (2026-09-25) [open]
-- [PR #606] ci: read the cache repo name from a secret (2026-12-20) [open]
-- [PR #605] chore(universe): refresh aggregated-scores-worst preset (2026-12-20) [open]
-- [PR #604] chore(universe): refresh aggregated-scores-best preset (2026-12-20) [open]
+- [PR #608] chore(universe): refresh aggregated-scores-best preset (2026-12-27) [open]
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-28</summary>
+
+- [PR #607] chore(deps): Bump wcmatch from 11.2 to 13.0 in the python-security group across 1 directory (2026-12-22) [closed]
+- [PR #606] ci: read the cache repo name from a secret (2026-12-20) [closed]
+- [PR #605] chore(universe): refresh aggregated-scores-worst preset (2026-12-20) [closed]
+- [PR #604] chore(universe): refresh aggregated-scores-best preset (2026-12-20) [closed]
+
+</details>
 
 <details><summary>2026-12-21</summary>
 

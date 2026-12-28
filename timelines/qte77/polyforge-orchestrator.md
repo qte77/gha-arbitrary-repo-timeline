@@ -5,6 +5,9 @@
 <!-- open-section-start -->
 ## Open
 
+- [ISSUE #142] Review nits deferred from #129, #130, #131 and the realpath fix (2026-12-26) [open]
+- [ISSUE #140] merge_check.py: follow-ups from the review (2026-12-22) [open]
+- [ISSUE #137] cc-parallel.sh: follow-ups from the result-check review (2026-12-22) [open]
 - [ISSUE #121] cc-parallel.sh: follow-ups from the #120 review (hooks, cost total, exit code, old bugs) (2026-11-30) [open]
 - [ISSUE #116] Retire per-repo devcontainers: the polyforge host runs `make setup` in each repo (2026-11-30) [open]
 - [ISSUE #106] Multi-session steering: closed session hierarchy, inbound settings per role, merge-gate script (2026-11-13) [open]
@@ -22,6 +25,16 @@
 <!-- open-section-end -->
 
 ## History
+
+<details><summary>2026-12-28</summary>
+
+- [PR #144] fix(make): stop recipes on the first failing command (.SHELLFLAGS := -ec) (2026-12-26) [closed]
+- [PR #143] docs(changelog): record the minimatch 11.0.10 lock bump (2026-12-26) [closed]
+- [PR #141] docs(merge-check): document --retry-delay and the exit codes (2026-12-22) [closed]
+- [PR #139] feat(merge-check): dry-run merge gate per PR (2026-12-22) [closed]
+- [PR #138] feat(cc-parallel): independent result check after each run (2026-12-22) [closed]
+
+</details>
 
 <details><summary>2026-12-21</summary>
 
