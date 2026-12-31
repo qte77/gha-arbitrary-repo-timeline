@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `.claude/settings.json` no longer sets `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE`:
+  with the user-level `CLAUDE_CODE_AUTO_COMPACT_WINDOW=200000` it made
+  compaction fire at about 100K tokens
 - `.github/dependabot.yml`: version updates once a month instead of once a week
 - Re-pinned the qte77/.github reusable workflows (`bump-version.yml`, `publish-release.yml`, `tag-release.yml`) from v0.1.2 to the v0.1.3 tag commit: the bump stops when the base branch moved after its checkout (qte77/.github#82); Release notes drop a trailing `---` separator (qte77/.github#84)
 - `publish-release.yml` restricts its `workflow_run` trigger to push runs from this repository on `main` (the publishing jobs also require the resolve job to succeed) and carries a scoped inline zizmor ignore for `dangerous-triggers` with the reason (the trigger is required: a `GITHUB_TOKEN` tag push never fires `push:` workflows)
